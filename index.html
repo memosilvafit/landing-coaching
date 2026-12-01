@@ -98,7 +98,20 @@ section{padding:72px 0}
 .tarjeta .quien i{font-style:normal;flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-size:14px}
 .tarjeta .anillo{position:absolute;inset:0;border-radius:var(--radius);box-shadow:inset 0 0 0 2px rgba(76,179,245,.0);transition:box-shadow .2s}
 .tarjeta:focus-visible .anillo,.tarjeta:hover .anillo{box-shadow:inset 0 0 0 2px var(--accent)}
+.carril.videos{grid-auto-columns:min(58vw,220px)}
+.tarjeta.video{aspect-ratio:9/16}
+.tarjeta.video .pie{padding-top:90px}
+.tarjeta.video .cita{font:600 15px/1.3 var(--body);color:var(--fg)}
+.tarjeta.video .etiqueta{position:absolute;top:12px;left:12px;font:700 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:rgba(5,13,34,.78);border:1px solid var(--line);border-radius:999px;padding:7px 10px;color:var(--accent)}
 .mas{margin-top:26px;display:grid;gap:12px}
+/* Reproductor de entrevistas */
+.reproductor{position:fixed;inset:0;z-index:100;background:#02060f;display:none;place-items:center;padding:calc(64px + env(safe-area-inset-top)) 16px calc(90px + env(safe-area-inset-bottom))}
+.reproductor.abierto{display:grid}
+.reproductor video{max-width:100%;max-height:100%;width:auto;height:auto;border-radius:14px;background:#000}
+.reproductor .encabezado{position:absolute;top:calc(14px + env(safe-area-inset-top));left:16px;right:16px;display:flex;align-items:center;justify-content:space-between;font:700 13px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.reproductor .cerrar{width:44px;height:44px;border:0;background:transparent;color:#fff;font-size:30px;line-height:1;cursor:pointer;margin-right:-8px}
+.reproductor .abajo{position:absolute;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));display:flex;justify-content:center}
+.reproductor .abajo .btn{padding:14px 22px;font-size:15px}
 .mas li{list-style:none;display:grid;grid-template-columns:1fr;gap:4px 14px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line)}
 @media (min-width:760px){.mas li{grid-template-columns:220px 1fr}}
 .mas ul{padding:0;margin:0}
@@ -252,6 +265,15 @@ footer a:hover{color:var(--fg)}
         <p class="lead">Toca una historia para verla completa. Son sus palabras.</p>
       </div>
       <div class="carril" id="carril"></div>
+
+      <div class="cabeza" style="margin:44px 0 22px">
+        <div>
+          <span class="eyebrow">Entrevistas</span>
+          <h2 style="margin-top:12px">En sus <span class="acento">palabras</span></h2>
+        </div>
+        <p class="lead">Un minuto con cada uno. Súbele al volumen.</p>
+      </div>
+      <div class="carril videos" id="entrevistas"></div>
 
       <div class="mas">
         <ul>
@@ -418,6 +440,12 @@ footer a:hover{color:var(--fg)}
 
 <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
 
+<div class="reproductor" id="reproductor" role="dialog" aria-modal="true" aria-label="Entrevista">
+  <div class="encabezado"><span id="rep-nombre"></span><button class="cerrar" id="rep-cerrar" type="button" aria-label="Cerrar">×</button></div>
+  <video id="rep-video" controls playsinline preload="none"></video>
+  <div class="abajo"><a class="btn js-ig" href="https://ig.me/m/memosilva.fit" target="_blank" rel="noopener">Quiero algo así: escribir por Instagram</a></div>
+</div>
+
 <div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Historia de un atleta">
   <div class="barras" id="barras"></div>
   <div class="encabezado"><span id="visor-nombre"></span><button class="cerrar" id="cerrar" type="button" aria-label="Cerrar">×</button></div>
@@ -437,6 +465,7 @@ const AJUSTES = {
 };
 
 const HISTORIAS = [
+  { id:'luis',      nombre:'Luis Morales',      dato:'Hyrox Pro Dobles: de 1:48 a 1:20 h', extra:'28 min menos en 8 meses, sin lesionarse', n:12 },
   { id:'alfonso',   nombre:'Alfonso Quevedo',   dato:'Hyrox: de 2:27 a 1:28 h',      extra:'Y de 104 a 94 kg',                       n:2 },
   { id:'abraham',   nombre:'Abraham Ibarra',    dato:'Medio maratón: 33 min menos',  extra:'De 2:42:00 a 2:09:53 en 5 meses',        n:6 },
   { id:'jose',      nombre:'José Canales',      dato:'Peso muerto de 330 a 500 lb',  extra:'Y un ultra de 50 km sin dejar el futbol', n:14, videos:[2,5,7] },
@@ -505,6 +534,41 @@ HISTORIAS.forEach((h, i) => {
   b.addEventListener('click', () => abrir(i));
   carril.appendChild(b);
 });
+
+/* ===== Entrevistas en video ===== */
+const ENTREVISTAS = [
+  { id:'charlie', nombre:'Carlos “Charlie” Contreras', etiqueta:'Hyrox',                    cita:'“Fueron 10 años en donde no toqué una caminadora.”' },
+  { id:'horacio', nombre:'Horacio',                    etiqueta:'Hyrox Dobles',             cita:'“En las clases sentía que iba progresando, pero tal vez en otros aspectos.”' },
+  { id:'gerardo', nombre:'Gerardo',                    etiqueta:'Primer maratón',           cita:'“Sub 4 horas. Hice 3:59 con 30 segundos.”' },
+  { id:'mel',     nombre:'Melissa Aguilar',            etiqueta:'Rumbo a su primer maratón', cita:'“Nunca creí haber corrido tantas distancias como lo hago hoy.”' },
+  { id:'alex',    nombre:'Alex González',              etiqueta:'Primer maratón',           cita:'“Yo fui asmático de niño, jamás me hubiera visto corriendo.”' },
+  { id:'jazmin',  nombre:'Jazmín García',              etiqueta:'Medio maratón y Hyrox',    cita:'“Mi último coach: si no te ibas a vomitar, no habías entrenado bien.”' },
+  { id:'alfredo', nombre:'Alfredo Moreno',             etiqueta:'De Hyrox a Ironman',       cita:'“Lo hice una semana y no tenía energía ni para vivir conmigo mismo.”' }
+];
+const rep = document.getElementById('reproductor'), repVideo = document.getElementById('rep-video');
+const carrilVideos = document.getElementById('entrevistas');
+ENTREVISTAS.forEach(e => {
+  const b = document.createElement('button');
+  b.className = 'tarjeta video'; b.type = 'button';
+  b.setAttribute('aria-label', 'Ver la entrevista de ' + e.nombre);
+  b.innerHTML = '<img src="assets/entrevistas/' + e.id + '.jpg" alt="" loading="lazy">' +
+    '<span class="etiqueta">' + e.etiqueta + '</span>' +
+    '<div class="pie"><div class="cita">' + e.cita + '</div>' +
+    '<div class="quien"><span>' + e.nombre + '</span><i aria-hidden="true">▶</i></div></div><span class="anillo"></span>';
+  b.addEventListener('click', () => {
+    document.getElementById('rep-nombre').textContent = e.nombre;
+    repVideo.poster = 'assets/entrevistas/' + e.id + '.jpg';
+    repVideo.src = 'assets/entrevistas/' + e.id + '.mp4';
+    rep.classList.add('abierto'); document.body.style.overflow = 'hidden';
+    repVideo.play().catch(() => {});
+    rastrear('ViewContent', { content_name: 'Entrevista ' + e.nombre });
+  });
+  carrilVideos.appendChild(b);
+});
+function cerrarRep(){ repVideo.pause(); repVideo.removeAttribute('src'); repVideo.load(); rep.classList.remove('abierto'); document.body.style.overflow = ''; }
+document.getElementById('rep-cerrar').addEventListener('click', cerrarRep);
+rep.addEventListener('click', ev => { if (ev.target === rep) cerrarRep(); });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && rep.classList.contains('abierto')) cerrarRep(); });
 
 /* ===== Visor tipo historias ===== */
 const visor = document.getElementById('visor'), medio = document.getElementById('medio'), barras = document.getElementById('barras');
