@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coaching 1-1 con Memo Silva · Run & Lift</title>
+<meta name="description" content="Coaching 1-1 para corredores y atletas de Hyrox: running y fuerza en un solo plan, con tus umbrales y check-in cada semana.">
+<meta name="theme-color" content="#050d22">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Coaching 1-1 con Memo Silva">
+<meta property="og:description" content="Entrenas duro y sigues atorado. No es falta de esfuerzo. Mira el video.">
+<meta property="og:image" content="https://coaching.memosilva.fit/assets/fotos/memo-hibrido-chaleco.jpg">
+<meta property="og:url" content="https://coaching.memosilva.fit/">
+<link rel="icon" type="image/svg+xml" href="assets/marca/isotipo-rl-fondo-azul.svg">
+<link rel="apple-touch-icon" href="assets/marca/isotipo-rl-blanco.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+<!-- Píxel de Meta -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','368056608001957');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=368056608001957&ev=PageView&noscript=1"></noscript>
+
+<style>
+:root{
+  --bg:#050d22; --bg-2:#0a1a3e; --surface:#0f2349; --surface-2:#142d5c;
+  --line:rgba(150,185,255,.16); --fg:#eef3ff; --muted:#a3b3d6; --dim:#7487b3;
+  --accent:#4cb3f5; --accent-ink:#04182e; --ok:#5fd59a; --no:#ff8a8a;
+  --display:"Archivo","Arial Black",Helvetica,sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.55 var(--body);overflow-x:hidden;
+  background-image:radial-gradient(1200px 600px at 80% -10%,rgba(76,179,245,.14),transparent 60%),radial-gradient(900px 500px at -10% 30%,rgba(47,109,224,.12),transparent 60%)}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+.eyebrow{font:700 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1,h2,h3{font-family:var(--display);font-variation-settings:"wdth" 78;text-transform:uppercase;margin:0;letter-spacing:-.005em}
+h1{font-weight:850;font-size:clamp(2.5rem,8.4vw,5rem);line-height:.92}
+h2{font-weight:800;font-size:clamp(2rem,6vw,3.3rem);line-height:.95}
+h3{font-weight:800;font-size:1.35rem;line-height:1.05}
+h1 .acento,h2 .acento{color:var(--accent)}
+p{margin:0}
+.lead{font-size:clamp(1.05rem,2.4vw,1.25rem);color:var(--muted);max-width:640px}
+section{padding:72px 0}
+.sep{border-top:1px solid var(--line)}
+
+/* Barra superior */
+.top{position:sticky;top:0;z-index:20;background:rgba(5,13,34,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.top img{height:20px;width:auto}
+.top a.mini{font:700 14px/1 var(--body);text-decoration:none;color:var(--accent);padding:10px 0}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--accent);color:var(--accent-ink);font:700 17px/1 var(--body);text-decoration:none;border:0;border-radius:999px;padding:18px 26px;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease;box-shadow:0 10px 30px -10px rgba(76,179,245,.6)}
+.btn:hover{transform:translateY(-1px);box-shadow:0 14px 34px -10px rgba(76,179,245,.75)}
+.btn:active{transform:translateY(0)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn.ancho{width:100%}
+.nota{font-size:14px;color:var(--dim);margin-top:12px}
+.palabra{font:700 .95em/1 var(--mono);color:var(--fg);background:var(--surface-2);border:1px solid var(--line);border-radius:6px;padding:3px 7px;letter-spacing:.04em}
+
+/* Héroe y video */
+.hero{padding:44px 0 64px}
+.hero h1{margin:16px 0 18px}
+.hero .lead{margin-bottom:28px}
+.vsl{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 30px 80px -30px rgba(0,0,0,.8)}
+.vsl iframe,.vsl video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vsl .poster{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;cursor:pointer;background:#000}
+.vsl .poster img{width:100%;height:100%;object-fit:cover;opacity:.55}
+.vsl .poster .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 0 0 12px rgba(76,179,245,.22)}
+.vsl .poster .play svg{width:30px;height:30px;margin-left:5px;fill:var(--accent-ink)}
+.vsl .poster .leyenda{position:absolute;left:0;right:0;bottom:18px;text-align:center;font:700 13px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--fg)}
+.despues{margin-top:22px;display:grid;gap:16px;background:linear-gradient(180deg,var(--surface),var(--bg-2));border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.despues p{color:var(--muted)}
+.despues strong{color:var(--fg)}
+
+/* Historias */
+.cabeza{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:28px}
+.cabeza .lead{font-size:1rem}
+.carril{display:grid;grid-auto-flow:column;grid-auto-columns:min(72vw,270px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;padding:4px 20px 18px;margin:0 -20px;scrollbar-width:none}
+.carril::-webkit-scrollbar{display:none}
+.tarjeta{scroll-snap-align:start;position:relative;aspect-ratio:4/5;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--surface);padding:0;cursor:pointer;text-align:left;color:var(--fg);font:inherit}
+.tarjeta img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.tarjeta:hover img{transform:scale(1.03)}
+.tarjeta .pie{position:absolute;left:0;right:0;bottom:0;padding:60px 16px 16px;background:linear-gradient(180deg,transparent,rgba(3,8,22,.92) 55%)}
+.tarjeta .dato{font:800 1.25rem/1.05 var(--display);font-variation-settings:"wdth" 80;text-transform:uppercase}
+.tarjeta .extra{font-size:14px;color:var(--muted);margin-top:4px}
+.tarjeta .quien{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;font:700 12px/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.tarjeta .quien i{font-style:normal;flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-size:14px}
+.tarjeta .anillo{position:absolute;inset:0;border-radius:var(--radius);box-shadow:inset 0 0 0 2px rgba(76,179,245,.0);transition:box-shadow .2s}
+.tarjeta:focus-visible .anillo,.tarjeta:hover .anillo{box-shadow:inset 0 0 0 2px var(--accent)}
+.mas{margin-top:26px;display:grid;gap:12px}
+.mas li{list-style:none;display:grid;grid-template-columns:1fr;gap:4px 14px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line)}
+@media (min-width:760px){.mas li{grid-template-columns:220px 1fr}}
+.mas ul{padding:0;margin:0}
+.mas b{font-weight:700}
+.mas span{color:var(--muted)}
+
+/* Problema */
+.pasos{display:grid;gap:14px;margin-top:32px;counter-reset:p}
+.paso{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;gap:8px}
+.paso::before{counter-increment:p;content:"0" counter(p);font:700 13px/1 var(--mono);color:var(--accent);letter-spacing:.1em}
+.paso p{color:var(--muted)}
+.remate{margin-top:28px;font:800 clamp(1.4rem,4vw,2rem)/1.05 var(--display);font-variation-settings:"wdth" 80;text-transform:uppercase}
+.remate span{color:var(--accent)}
+
+/* Método */
+.metodo{display:grid;gap:28px;align-items:start}
+.metodo .foto{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5}
+.metodo .foto img{width:100%;height:100%;object-fit:cover}
+.lista{display:grid;gap:22px;margin-top:28px}
+.item{display:grid;grid-template-columns:40px 1fr;gap:14px}
+.item .ico{width:40px;height:40px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);display:grid;place-items:center}
+.item .ico svg{width:20px;height:20px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.item p{color:var(--muted);margin-top:6px}
+
+/* Para quién */
+.dos{display:grid;gap:14px;margin-top:32px}
+.caja{border-radius:var(--radius);padding:24px;border:1px solid var(--line);background:var(--surface)}
+.caja h3{margin-bottom:14px}
+.caja ul{margin:0;padding:0;display:grid;gap:12px}
+.caja li{list-style:none;display:grid;grid-template-columns:22px 1fr;gap:10px;color:var(--muted)}
+.caja li::before{font:700 16px/1.4 var(--mono)}
+.caja.si li::before{content:"✓";color:var(--ok)}
+.caja.no{background:transparent}
+.caja.no li::before{content:"✕";color:var(--no)}
+
+/* Sobre Memo */
+.memo{display:grid;gap:28px;align-items:center}
+.memo .foto{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);aspect-ratio:1/1}
+.memo .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.memo p{color:var(--muted);margin-top:14px}
+.memo p strong{color:var(--fg)}
+
+/* Preguntas */
+details{border-top:1px solid var(--line);padding:6px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:16px 0;font-weight:700;font-size:1.05rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:700 22px/1 var(--mono);color:var(--accent);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);padding:0 0 18px;max-width:700px}
+
+/* Cierre */
+.cierre{text-align:center}
+.cierre .lead{margin:18px auto 28px}
+.cierre .btn{min-width:min(100%,360px)}
+footer{padding:36px 0 110px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+footer nav{display:flex;gap:18px}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--fg)}
+
+/* Barra fija en celular */
+.fija{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(5,13,34,0),rgba(5,13,34,.96) 35%);transform:translateY(110%);transition:transform .3s ease}
+.fija.ver{transform:none}
+.fija .btn{width:100%;padding:16px 20px}
+
+/* Aviso */
+.aviso{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);opacity:0;z-index:60;background:var(--fg);color:var(--accent-ink);font-weight:700;font-size:15px;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none;max-width:calc(100vw - 32px);text-align:center}
+.aviso.ver{opacity:1;transform:translate(-50%,0)}
+
+/* Visor de historias */
+.visor{position:fixed;inset:0;z-index:100;background:#000;display:none;touch-action:none}
+.visor.abierto{display:block}
+.visor .barras{position:absolute;top:calc(10px + env(safe-area-inset-top));left:12px;right:12px;display:flex;gap:4px;z-index:3}
+.visor .barras i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.3);overflow:hidden}
+.visor .barras i b{display:block;height:100%;width:0;background:#fff}
+.visor .encabezado{position:absolute;top:calc(22px + env(safe-area-inset-top));left:12px;right:12px;display:flex;align-items:center;justify-content:space-between;z-index:3;font:700 13px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.visor .cerrar{width:44px;height:44px;border:0;background:transparent;color:#fff;font-size:30px;line-height:1;cursor:pointer;margin-right:-8px}
+.visor .medio{position:absolute;inset:0;display:grid;place-items:center;padding:calc(70px + env(safe-area-inset-top)) 0 calc(84px + env(safe-area-inset-bottom))}
+.visor .medio img,.visor .medio video{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:12px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.visor .zona{position:absolute;top:70px;bottom:84px;z-index:2;background:transparent;border:0;cursor:pointer}
+.visor .zona.atras{left:0;width:35%}
+.visor .zona.adelante{right:0;width:65%}
+.visor .abajo{position:absolute;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:4;display:flex;justify-content:center}
+.visor .abajo .btn{padding:14px 22px;font-size:15px}
+
+@media (min-width:760px){
+  section{padding:96px 0}
+  .hero{padding:64px 0 80px}
+  .despues{grid-template-columns:1fr auto;align-items:center;padding:26px 30px}
+  .pasos{grid-template-columns:repeat(3,1fr)}
+  .metodo{grid-template-columns:1fr 1.15fr;gap:56px}
+  .metodo .foto{position:sticky;top:90px}
+  .dos{grid-template-columns:1fr 1fr}
+  .memo{grid-template-columns:.9fr 1.1fr;gap:56px}
+  .carril{grid-auto-columns:260px;margin:0;padding:4px 0 18px}
+  .fija{display:none}
+  footer{padding-bottom:40px}
+  .aviso{bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#inicio" aria-label="Run & Lift, inicio"><img src="assets/marca/logo-run-lift-blanco.svg" alt="Run & Lift" width="120" height="28"></a>
+    <a class="mini js-ig" href="https://ig.me/m/memosilva.fit" target="_blank" rel="noopener">Escríbeme</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- Héroe + VSL -->
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Coaching 1-1 con Memo Silva</span>
+      <h1>Entrenas duro y sigues atorado. <span class="acento">No es falta de esfuerzo.</span></h1>
+      <p class="lead">Casi siempre es falta de dirección: nadie te calculó tus umbrales, así que entrenas contra un ritmo que te inventaste. En este video te explico cómo lo resolvemos con corredores y atletas de Hyrox.</p>
+
+      <div class="vsl" id="vsl">
+        <button class="poster" type="button" aria-label="Reproducir el video">
+          <img src="assets/fotos/memo-hibrido-chaleco.jpg" alt="" width="1400" height="933">
+          <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span>
+          <span class="leyenda" id="vsl-leyenda">Mira el video completo</span>
+        </button>
+      </div>
+
+      <div class="despues">
+        <p><strong>Cuando termines el video,</strong> mándame <span class="palabra js-palabra">VIDEO</span> por Instagram y dime qué fue lo que más te hizo sentido. Con eso mi equipo te escribe para agendar una llamada.</p>
+        <div>
+          <a class="btn ancho js-ig" href="https://ig.me/m/memosilva.fit" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            Escribir por Instagram
+          </a>
+        </div>
+      </div>
+      <p class="nota">Al tocar el botón copiamos el mensaje por ti: solo pégalo en el chat.</p>
+    </div>
+  </section>
+
+  <!-- Resultados -->
+  <section class="sep" id="resultados">
+    <div class="wrap">
+      <div class="cabeza">
+        <div>
+          <span class="eyebrow">Resultados</span>
+          <h2 style="margin-top:12px">Atletas que se <span class="acento">desatoraron</span></h2>
+        </div>
+        <p class="lead">Toca una historia para verla completa. Son sus palabras.</p>
+      </div>
+      <div class="carril" id="carril"></div>
+
+      <div class="mas">
+        <ul>
+          <li><b>Rodrigo Zazueta</b><span>Llegó al 10&nbsp;% de grasa en 5 meses y terminó el Maratón CDMX.</span></li>
+          <li><b>Jimena Tamez</b><span>Nunca había corrido y no le gustaba correr. Terminó su primer Hyrox.</span></li>
+          <li><b>Miranda Pérez</b><span>Terminó su medio maratón sin detenerse. Ahora va por metas más grandes.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Por qué te atoras -->
+  <section class="sep">
+    <div class="wrap">
+      <span class="eyebrow">Por qué te atoras</span>
+      <h2 style="margin-top:12px;max-width:820px">Hiciste todo y no pasó nada. Esto es lo que <span class="acento">suele estar pasando.</span></h2>
+      <div class="pasos">
+        <div class="paso">
+          <h3>Entrenas contra un ritmo inventado</h3>
+          <p>La intensidad debería ser un porcentaje de tu umbral, no un número que viste en internet ni el que le funcionó a alguien más.</p>
+        </div>
+        <div class="paso">
+          <h3>Todo se siente igual de intenso</h3>
+          <p>Sin umbrales, cualquier sesión dura parece válida. Haces demasiado de lo mismo y el cuerpo deja de responder. Hay veces que progresas más haciendo un poquito menos.</p>
+        </div>
+        <div class="paso">
+          <h3>Nadie está viendo tus datos</h3>
+          <p>El plan del reloj, el de ChatGPT o una clase grupal no se ajustan a tu semana. Y un coach con demasiados clientes no alcanza a ver lo que tú no ves.</p>
+        </div>
+      </div>
+      <p class="remate">El problema casi nunca es el volumen. <span>Es la dirección.</span></p>
+    </div>
+  </section>
+
+  <!-- Cómo trabajamos -->
+  <section class="sep">
+    <div class="wrap metodo">
+      <div class="foto"><img src="assets/fotos/memo-hyrox-sled.jpg" alt="Memo Silva empujando el sled en Hyrox" loading="lazy" width="933" height="1400"></div>
+      <div>
+        <span class="eyebrow">Cómo trabajamos</span>
+        <h2 style="margin-top:12px">Un plan hecho <span class="acento">para ti</span>, ajustado cada semana</h2>
+        <div class="lista">
+          <div class="item">
+            <span class="ico"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+            <div><h3>Tus umbrales, tus ritmos</h3><p>Calculamos tus zonas y ritmos a partir de tu umbral. Cada sesión trae una nota con el porqué del estímulo, para que tú también vayas aprendiendo.</p></div>
+          </div>
+          <div class="item">
+            <span class="ico"><svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg></span>
+            <div><h3>Running y fuerza en una sola semana</h3><p>Un solo plan que acomoda la carrera y el gimnasio según tus días, tu trabajo y tus viajes. La fuerza se mide por grupo muscular para que no pierdas músculo mientras corres.</p></div>
+          </div>
+          <div class="item">
+            <span class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 3v4M16 3v4M4 10h16M9 14l2 2 4-4"/></svg></span>
+            <div><h3>Check-in cada semana</h3><p>Revisamos cómo te sentiste y lo que registraste, y ajustamos. Si algo duele o la semana se complica, el plan se mueve contigo.</p></div>
+          </div>
+          <div class="item">
+            <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3c4 4 6 7 6 10a6 6 0 0 1-12 0c0-3 2-6 6-10z"/></svg></span>
+            <div><h3>Nutrición y estrategia de carrera</h3><p>Metas y menú en tu app. Para la carrera: carga de carbohidratos en gramos por kilo y geles que ensayas antes del día.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Para quién -->
+  <section class="sep">
+    <div class="wrap">
+      <span class="eyebrow">Para quién es</span>
+      <h2 style="margin-top:12px">Esto es para ti <span class="acento">si…</span></h2>
+      <div class="dos">
+        <div class="caja si">
+          <h3>Sí es para ti</h3>
+          <ul>
+            <li>Ya corres o haces Hyrox y sientes que te estancaste.</li>
+            <li>Tienes una carrera en el calendario: 10K, medio maratón, maratón o Hyrox.</li>
+            <li>Quieres correr mejor sin perder fuerza ni músculo.</li>
+            <li>Puedes registrar tus entrenamientos y contestar un check-in cada semana.</li>
+          </ul>
+        </div>
+        <div class="caja no">
+          <h3>No es para ti</h3>
+          <ul>
+            <li>Buscas una rutina genérica o clases a morir todos los días.</li>
+            <li>Quieres que te garantice un tiempo en cierto número de semanas.</li>
+            <li>No tienes tiempo de registrar ni de contestar el check-in.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="nota" style="font-size:16px;margin-top:20px">Si no es para ti, te lo voy a decir en la llamada.</p>
+    </div>
+  </section>
+
+  <!-- Sobre Memo -->
+  <section class="sep">
+    <div class="wrap memo">
+      <div class="foto"><img src="assets/fotos/memo-hyrox-lunges.jpg" alt="Memo Silva compitiendo en Hyrox" loading="lazy" width="1400" height="933"></div>
+      <div>
+        <span class="eyebrow">Quién te entrena</span>
+        <h2 style="margin-top:12px">Soy Memo Silva</h2>
+        <p>Entreno en línea a corredores y atletas de Hyrox, y compito en Hyrox y ATHX. Explico el porqué del entrenamiento en mi podcast <strong>Más Allá del Fitness</strong> y en Instagram.</p>
+        <p>Trabajo con un número limitado de atletas, porque la única forma de ver lo que tú no ves es revisar tus datos de verdad, cada semana.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Preguntas -->
+  <section class="sep">
+    <div class="wrap">
+      <span class="eyebrow">Preguntas</span>
+      <h2 style="margin:12px 0 24px">Lo que me preguntan antes de empezar</h2>
+      <details>
+        <summary>¿Qué pasa después de que te escribo?</summary>
+        <p>Mi equipo te contesta por Instagram, te hace un par de preguntas sobre tu objetivo y agenda contigo una llamada para ver tu caso.</p>
+      </details>
+      <details>
+        <summary>¿Necesito experiencia?</summary>
+        <p>No. Jimena nunca había corrido y terminó su primer Hyrox. Lo que sí necesitas es constancia para registrar tus entrenamientos y hacer el check-in.</p>
+      </details>
+      <details>
+        <summary>¿En cuánto tiempo voy a ver resultados?</summary>
+        <p>Con una buena estructura se progresa rápido. Si no es en 12 semanas, tal vez son 16. No te voy a prometer un tiempo en un número de semanas.</p>
+      </details>
+      <details>
+        <summary>¿Me sirve si viajo o tengo poco tiempo?</summary>
+        <p>Sí. El plan se ajusta a tu agenda. Polo viaja seguido por trabajo y entrena en hoteles o sin equipo cuando hace falta.</p>
+      </details>
+      <details>
+        <summary>¿Cuánto cuesta?</summary>
+        <p>Lo platicamos en la llamada, cuando sepamos qué necesitas.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Cierre -->
+  <section class="sep cierre">
+    <div class="wrap">
+      <span class="eyebrow">Siguiente paso</span>
+      <h2 style="margin-top:12px">¿Ya viste <span class="acento">el video?</span></h2>
+      <p class="lead">Mándame <span class="palabra js-palabra">VIDEO</span> por Instagram y dime qué fue lo que más te hizo sentido. Mi equipo te escribe para agendar la llamada.</p>
+      <a class="btn js-ig" href="https://ig.me/m/memosilva.fit" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        Escribir por Instagram
+      </a>
+      <p class="nota">Al tocar el botón copiamos el mensaje por ti: solo pégalo en el chat.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Run &amp; Lift · Memo Silva · 2026</span>
+    <nav>
+      <a href="https://www.instagram.com/memosilva.fit/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://app.memosilva.fit" target="_blank" rel="noopener">Entrar a la app</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="fija" id="fija">
+  <a class="btn js-ig" href="https://ig.me/m/memosilva.fit" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+    Ya lo vi: escribir por Instagram
+  </a>
+</div>
+
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Historia de un atleta">
+  <div class="barras" id="barras"></div>
+  <div class="encabezado"><span id="visor-nombre"></span><button class="cerrar" id="cerrar" type="button" aria-label="Cerrar">×</button></div>
+  <div class="medio" id="medio"></div>
+  <button class="zona atras" id="atras" type="button" aria-label="Anterior"></button>
+  <button class="zona adelante" id="adelante" type="button" aria-label="Siguiente"></button>
+  <div class="abajo"><a class="btn js-ig" href="https://ig.me/m/memosilva.fit" target="_blank" rel="noopener">Quiero algo así: escribir por Instagram</a></div>
+</div>
+
+<script>
+/* ===== Ajustes: lo único que hay que tocar ===== */
+const AJUSTES = {
+  instagram: 'memosilva.fit',     // cuenta que recibe los mensajes
+  palabra: 'VIDEO',               // palabra clave que mandan
+  // El video principal. tipo: 'youtube' | 'vimeo' | 'mp4' | '' (vacío = aún no está)
+  vsl: { tipo: '', id: '' }
+};
+
+const HISTORIAS = [
+  { id:'alfonso',   nombre:'Alfonso Quevedo',   dato:'Hyrox: de 2:27 a 1:28 h',      extra:'Y de 104 a 94 kg',                       n:2 },
+  { id:'abraham',   nombre:'Abraham Ibarra',    dato:'Medio maratón: 33 min menos',  extra:'De 2:42:00 a 2:09:53 en 5 meses',        n:6 },
+  { id:'jose',      nombre:'José Canales',      dato:'Peso muerto de 330 a 500 lb',  extra:'Y un ultra de 50 km sin dejar el futbol', n:14, videos:[2,5,7] },
+  { id:'christian', nombre:'Christian Quezada', dato:'Ironman 70.3 Monterrey',       extra:'Después Hyrox y el Ultra 30K de Coahuila', n:13 },
+  { id:'polo',      nombre:'Polo Canales',      dato:'Más fuerza y mejor glucosa',   extra:'Aunque viaja seguido por trabajo',       n:11, videos:[2,4,7,10] }
+];
+
+/* ===== Mensaje e Instagram ===== */
+const igUrl = 'https://ig.me/m/' + AJUSTES.instagram;
+const mensaje = AJUSTES.palabra + '. Ya vi el video. Lo que más me hizo sentido fue: ';
+const rastrear = (ev, datos) => { try { window.fbq && fbq('track', ev, datos || {}); } catch(e){} };
+const aviso = (txt) => { const a = document.getElementById('aviso'); a.textContent = txt; a.classList.add('ver'); clearTimeout(aviso.t); aviso.t = setTimeout(() => a.classList.remove('ver'), 3200); };
+
+function copiar(texto){
+  try {
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(texto).catch(() => {}); return; }
+  } catch(e){}
+  try {
+    const t = document.createElement('textarea'); t.value = texto; t.setAttribute('readonly',''); t.style.position='fixed'; t.style.opacity='0';
+    document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove();
+  } catch(e){}
+}
+
+document.querySelectorAll('.js-palabra').forEach(el => el.textContent = AJUSTES.palabra);
+document.querySelectorAll('.js-ig').forEach(a => {
+  a.href = igUrl;
+  a.addEventListener('click', () => {
+    copiar(mensaje);
+    aviso('Mensaje copiado. Pégalo en el chat de Instagram.');
+    rastrear('Contact', { content_name: 'Instagram ' + AJUSTES.palabra });
+  });
+});
+
+/* ===== Video principal ===== */
+(function(){
+  const caja = document.getElementById('vsl');
+  const v = AJUSTES.vsl;
+  const boton = caja.querySelector('.poster');
+  if (!v.tipo || !v.id) {
+    document.getElementById('vsl-leyenda').textContent = 'El video se publica en unas horas';
+    boton.disabled = true; boton.style.cursor = 'default';
+    caja.querySelector('.play').style.opacity = '.35';
+    return;
+  }
+  boton.addEventListener('click', () => {
+    let html = '';
+    if (v.tipo === 'youtube') html = '<iframe src="https://www.youtube-nocookie.com/embed/' + v.id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Video"></iframe>';
+    else if (v.tipo === 'vimeo') html = '<iframe src="https://player.vimeo.com/video/' + v.id + '?autoplay=1&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Video"></iframe>';
+    else if (v.tipo === 'mp4') html = '<video src="' + v.id + '" controls autoplay playsinline></video>';
+    caja.innerHTML = html;
+    rastrear('ViewContent', { content_name: 'VSL' });
+    const vid = caja.querySelector('video');
+    if (vid) vid.addEventListener('ended', () => { document.getElementById('fija').classList.add('ver'); aviso('Ahora mándame ' + AJUSTES.palabra + ' por Instagram.'); });
+  });
+})();
+
+/* ===== Tarjetas de historias ===== */
+const carril = document.getElementById('carril');
+HISTORIAS.forEach((h, i) => {
+  const b = document.createElement('button');
+  b.className = 'tarjeta'; b.type = 'button';
+  b.setAttribute('aria-label', 'Ver la historia de ' + h.nombre);
+  b.innerHTML = '<img src="assets/historias/' + h.id + '/01.jpg" alt="" loading="lazy">' +
+    '<div class="pie"><div class="dato">' + h.dato + '</div><div class="extra">' + h.extra + '</div>' +
+    '<div class="quien"><span>' + h.nombre + '</span><i aria-hidden="true">▶</i></div></div><span class="anillo"></span>';
+  b.addEventListener('click', () => abrir(i));
+  carril.appendChild(b);
+});
+
+/* ===== Visor tipo historias ===== */
+const visor = document.getElementById('visor'), medio = document.getElementById('medio'), barras = document.getElementById('barras');
+let actual = 0, lamina = 0, timer = null, inicio = 0, restante = 0, pausado = false;
+const DURA = 7000;
+const ruta = (h, k) => { const n = String(k).padStart(2,'0'); return 'assets/historias/' + h.id + '/' + n + ((h.videos||[]).includes(k) ? '.mp4' : '.jpg'); };
+
+function abrir(i){
+  actual = i; lamina = 1;
+  visor.classList.add('abierto'); document.body.style.overflow = 'hidden';
+  rastrear('ViewContent', { content_name: 'Historia ' + HISTORIAS[i].nombre });
+  mostrar();
+}
+function cerrar(){
+  clearTimeout(timer); visor.classList.remove('abierto'); document.body.style.overflow = ''; medio.innerHTML = '';
+}
+function mostrar(){
+  clearTimeout(timer); pausado = false;
+  const h = HISTORIAS[actual];
+  document.getElementById('visor-nombre').textContent = h.nombre;
+  barras.innerHTML = '';
+  for (let k = 1; k <= h.n; k++) { const i = document.createElement('i'); const b = document.createElement('b'); if (k < lamina) b.style.width = '100%'; i.appendChild(b); barras.appendChild(i); }
+  const src = ruta(h, lamina);
+  const esVideo = src.endsWith('.mp4');
+  medio.innerHTML = esVideo ? '<video src="' + src + '" autoplay muted playsinline></video>' : '<img src="' + src + '" alt="Lámina ' + lamina + ' de ' + h.n + ' de la historia de ' + h.nombre + '">';
+  const barra = barras.children[lamina-1].firstChild;
+  if (esVideo) {
+    const v = medio.querySelector('video');
+    v.addEventListener('timeupdate', () => { if (v.duration) barra.style.width = (v.currentTime / v.duration * 100) + '%'; });
+    v.addEventListener('ended', siguiente);
+    v.play().catch(() => {});
+  } else {
+    restante = DURA; correr(barra);
+  }
+  // precarga la siguiente
+  if (lamina < h.n) { const s = ruta(h, lamina+1); if (!s.endsWith('.mp4')) { const im = new Image(); im.src = s; } }
+}
+function correr(barra){
+  inicio = performance.now();
+  const base = DURA - restante;
+  barra.style.transition = 'none'; barra.style.width = (base / DURA * 100) + '%';
+  requestAnimationFrame(() => { barra.style.transition = 'width ' + restante + 'ms linear'; barra.style.width = '100%'; });
+  timer = setTimeout(siguiente, restante);
+}
+function pausar(){
+  if (pausado) return; pausado = true;
+  const v = medio.querySelector('video'); if (v) { v.pause(); return; }
+  clearTimeout(timer); restante = Math.max(0, restante - (performance.now() - inicio));
+  const barra = barras.children[lamina-1].firstChild; const w = getComputedStyle(barra).width; barra.style.transition = 'none'; barra.style.width = w;
+}
+function seguir(){
+  if (!pausado) return; pausado = false;
+  const v = medio.querySelector('video'); if (v) { v.play().catch(()=>{}); return; }
+  correr(barras.children[lamina-1].firstChild);
+}
+function siguiente(){
+  const h = HISTORIAS[actual];
+  if (lamina < h.n) { lamina++; mostrar(); }
+  else if (actual < HISTORIAS.length - 1) { actual++; lamina = 1; rastrear('ViewContent', { content_name: 'Historia ' + HISTORIAS[actual].nombre }); mostrar(); }
+  else cerrar();
+}
+function anterior(){
+  if (lamina > 1) { lamina--; mostrar(); }
+  else if (actual > 0) { actual--; lamina = HISTORIAS[actual].n; mostrar(); }
+  else mostrar();
+}
+
+// Tocar = avanzar o regresar; mantener presionado = pausa
+let presion = null, largo = false;
+['atras','adelante'].forEach(id => {
+  const z = document.getElementById(id);
+  z.addEventListener('pointerdown', () => { largo = false; presion = setTimeout(() => { largo = true; pausar(); }, 220); });
+  z.addEventListener('pointerup', () => { clearTimeout(presion); if (largo) { seguir(); return; } id === 'atras' ? anterior() : siguiente(); });
+  z.addEventListener('pointerleave', () => { clearTimeout(presion); if (largo) { seguir(); largo = false; } });
+  z.addEventListener('contextmenu', e => e.preventDefault());
+});
+document.getElementById('cerrar').addEventListener('click', cerrar);
+document.addEventListener('keydown', e => {
+  if (!visor.classList.contains('abierto')) return;
+  if (e.key === 'Escape') cerrar();
+  if (e.key === 'ArrowRight') siguiente();
+  if (e.key === 'ArrowLeft') anterior();
+});
+// deslizar hacia abajo para cerrar
+let y0 = null;
+visor.addEventListener('touchstart', e => { y0 = e.touches[0].clientY; }, { passive:true });
+visor.addEventListener('touchend', e => { if (y0 !== null && e.changedTouches[0].clientY - y0 > 90) cerrar(); y0 = null; });
+
+/* ===== Barra fija en celular: aparece al pasar el video ===== */
+const fija = document.getElementById('fija');
+const despues = document.querySelector('.despues');
+const cierre = document.querySelector('.cierre');
+const revisarFija = () => fija.classList.toggle('ver', despues.getBoundingClientRect().bottom < 0 && cierre.getBoundingClientRect().top > innerHeight * 0.8);
+addEventListener('scroll', revisarFija, { passive: true });
+revisarFija();
+</script>
+</body>
+</html>
