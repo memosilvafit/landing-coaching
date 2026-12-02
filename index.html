@@ -461,7 +461,7 @@ const AJUSTES = {
   instagram: 'memosilva.fit',     // cuenta que recibe los mensajes
   palabra: 'VIDEO',               // palabra clave que mandan
   // El video principal. tipo: 'youtube' | 'vimeo' | 'mp4' | '' (vacío = aún no está)
-  vsl: { tipo: '', id: '' }
+  vsl: { tipo: 'youtube', id: 'eOEAhX70xfE' }
 };
 
 const HISTORIAS = [
@@ -510,15 +510,45 @@ document.querySelectorAll('.js-ig').forEach(a => {
     caja.querySelector('.play').style.opacity = '.35';
     return;
   }
+  // Avisos de avance para Meta (públicos de quien vio 25, 50, 75 y 100 %)
+  let empezo = false; const hitos = {};
+  const empezar = () => { if (!empezo) { empezo = true; rastrear('ViewContent', { content_name: 'VSL' }); } };
+  const avance = (pct) => [25, 50, 75].forEach(h => { if (pct >= h && !hitos[h]) { hitos[h] = 1; try { window.fbq && fbq('trackCustom', 'VSL' + h); } catch(e){} } });
+  const terminado = () => {
+    if (!hitos[100]) { hitos[100] = 1; try { window.fbq && fbq('trackCustom', 'VSL100'); } catch(e){} }
+    aviso('Ahora mándame ' + AJUSTES.palabra + ' por Instagram.');
+    document.querySelector('.despues').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  };
+
+  if (v.tipo === 'youtube') {
+    // El reproductor se carga desde el inicio para que en celular baste un toque
+    caja.innerHTML = '<div id="yt"></div>';
+    const crear = () => {
+      const p = new YT.Player('yt', {
+        host: 'https://www.youtube-nocookie.com', videoId: v.id,
+        playerVars: { rel: 0, modestbranding: 1, playsinline: 1 },
+        events: { onStateChange: e => {
+          if (e.data === YT.PlayerState.PLAYING) empezar();
+          if (e.data === YT.PlayerState.ENDED) terminado();
+        } }
+      });
+      setInterval(() => { try { const d = p.getDuration(), t = p.getCurrentTime(); if (d) avance(t / d * 100); } catch(e){} }, 3000);
+    };
+    if (window.YT && YT.Player) crear();
+    else { window.onYouTubeIframeAPIReady = crear; const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; document.head.appendChild(s); }
+    return;
+  }
   boton.addEventListener('click', () => {
     let html = '';
-    if (v.tipo === 'youtube') html = '<iframe src="https://www.youtube-nocookie.com/embed/' + v.id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Video"></iframe>';
-    else if (v.tipo === 'vimeo') html = '<iframe src="https://player.vimeo.com/video/' + v.id + '?autoplay=1&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Video"></iframe>';
+    if (v.tipo === 'vimeo') html = '<iframe src="https://player.vimeo.com/video/' + v.id + '?autoplay=1&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Video"></iframe>';
     else if (v.tipo === 'mp4') html = '<video src="' + v.id + '" controls autoplay playsinline></video>';
     caja.innerHTML = html;
-    rastrear('ViewContent', { content_name: 'VSL' });
+    empezar();
     const vid = caja.querySelector('video');
-    if (vid) vid.addEventListener('ended', () => { document.getElementById('fija').classList.add('ver'); aviso('Ahora mándame ' + AJUSTES.palabra + ' por Instagram.'); });
+    if (vid) {
+      vid.addEventListener('timeupdate', () => { if (vid.duration) avance(vid.currentTime / vid.duration * 100); });
+      vid.addEventListener('ended', terminado);
+    }
   });
 })();
 
