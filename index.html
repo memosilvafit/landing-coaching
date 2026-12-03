@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Coaching 1-1 con Memo Silva · Run & Lift</title>
 <meta name="description" content="Coaching 1-1 para corredores y atletas de Hyrox: running y fuerza en un solo plan, con tus umbrales y check-in cada semana.">
-<meta name="theme-color" content="#050d22">
+<meta name="theme-color" content="#0a0b0f">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Coaching 1-1 con Memo Silva">
 <meta property="og:description" content="Entrenas duro y sigues atorado. No es falta de esfuerzo. Mira el video.">
@@ -13,9 +13,12 @@
 <meta property="og:url" content="https://coaching.memosilva.fit/">
 <link rel="icon" type="image/svg+xml" href="assets/marca/isotipo-rl-fondo-azul.svg">
 <link rel="apple-touch-icon" href="assets/marca/isotipo-rl-blanco.png">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+<!-- Mismo diseño que memosilva.fit: assets/sitio.css es una copia de su hoja de estilos -->
+<link rel="stylesheet" href="assets/sitio.css?v=20261202225413">
 
 <!-- Píxel de Meta -->
 <script>
@@ -26,211 +29,73 @@ fbq('track','PageView');
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=368056608001957&ev=PageView&noscript=1"></noscript>
 
 <style>
-:root{
-  --bg:#050d22; --bg-2:#0a1a3e; --surface:#0f2349; --surface-2:#142d5c;
-  --line:rgba(150,185,255,.16); --fg:#eef3ff; --muted:#a3b3d6; --dim:#7487b3;
-  --accent:#4cb3f5; --accent-ink:#04182e; --ok:#5fd59a; --no:#ff8a8a;
-  --display:"Archivo","Arial Black",Helvetica,sans-serif;
-  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
-  --radius:18px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.55 var(--body);overflow-x:hidden;
-  background-image:radial-gradient(1200px 600px at 80% -10%,rgba(76,179,245,.14),transparent 60%),radial-gradient(900px 500px at -10% 30%,rgba(47,109,224,.12),transparent 60%)}
-img,video{display:block;max-width:100%}
-a{color:inherit}
-.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
-.eyebrow{font:700 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-h1,h2,h3{font-family:var(--display);font-variation-settings:"wdth" 78;text-transform:uppercase;margin:0;letter-spacing:-.005em}
-h1{font-weight:850;font-size:clamp(2.5rem,8.4vw,5rem);line-height:.92}
-h2{font-weight:800;font-size:clamp(2rem,6vw,3.3rem);line-height:.95}
-h3{font-weight:800;font-size:1.35rem;line-height:1.05}
-h1 .acento,h2 .acento{color:var(--accent)}
-p{margin:0}
-.lead{font-size:clamp(1.05rem,2.4vw,1.25rem);color:var(--muted);max-width:640px}
-section{padding:72px 0}
-.sep{border-top:1px solid var(--line)}
-
-/* Barra superior */
-.top{position:sticky;top:0;z-index:20;background:rgba(5,13,34,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.top img{height:20px;width:auto}
-.top a.mini{font:700 14px/1 var(--body);text-decoration:none;color:var(--accent);padding:10px 0}
-
-/* Botones */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--accent);color:var(--accent-ink);font:700 17px/1 var(--body);text-decoration:none;border:0;border-radius:999px;padding:18px 26px;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease;box-shadow:0 10px 30px -10px rgba(76,179,245,.6)}
-.btn:hover{transform:translateY(-1px);box-shadow:0 14px 34px -10px rgba(76,179,245,.75)}
-.btn:active{transform:translateY(0)}
-.btn svg{width:22px;height:22px;flex:none}
-.btn.ancho{width:100%}
-.nota{font-size:14px;color:var(--dim);margin-top:12px}
-.palabra{font:700 .95em/1 var(--mono);color:var(--fg);background:var(--surface-2);border:1px solid var(--line);border-radius:6px;padding:3px 7px;letter-spacing:.04em}
-
-/* Héroe y video */
-.hero{padding:44px 0 64px}
-.hero h1{margin:16px 0 18px}
-.hero .lead{margin-bottom:28px}
-.vsl{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 30px 80px -30px rgba(0,0,0,.8)}
+/* Lo propio de la landing; el resto viene de assets/sitio.css */
+.hero.landing{padding:108px 0 64px}
+.hero.landing h1{font-size:clamp(2.3rem,6.6vw,4.6rem);max-width:1000px;margin:18px auto 20px}
+.hero.landing .lead{margin:0 auto 36px}
+.vsl{position:relative;aspect-ratio:16/9;max-width:1040px;margin:0 auto;border-radius:var(--radius);overflow:hidden;background:#000;border:1px solid var(--line-2);box-shadow:0 40px 120px -40px var(--azul-glow),0 30px 80px -30px rgba(0,0,0,.85)}
 .vsl iframe,.vsl video{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vsl .poster{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;cursor:pointer;background:#000}
-.vsl .poster img{width:100%;height:100%;object-fit:cover;opacity:.55}
-.vsl .poster .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 0 0 12px rgba(76,179,245,.22)}
-.vsl .poster .play svg{width:30px;height:30px;margin-left:5px;fill:var(--accent-ink)}
-.vsl .poster .leyenda{position:absolute;left:0;right:0;bottom:18px;text-align:center;font:700 13px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--fg)}
-.despues{margin-top:22px;display:grid;gap:16px;background:linear-gradient(180deg,var(--surface),var(--bg-2));border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.vsl .poster img{width:100%;height:100%;object-fit:cover;opacity:.5;filter:grayscale(1)}
+.vsl .poster .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:linear-gradient(180deg,var(--acento-2),var(--acento));display:grid;place-items:center;box-shadow:0 0 0 12px rgba(31,148,234,.2),0 10px 40px -8px var(--acento-halo)}
+.vsl .poster .play svg{width:30px;height:30px;margin-left:5px;fill:var(--acento-ink)}
+.vsl .poster .leyenda{position:absolute;left:0;right:0;bottom:18px;text-align:center;font:500 12px/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--fg)}
+.despues{max-width:1040px;margin:22px auto 0;display:grid;gap:18px;text-align:left;background:var(--vidrio),var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
 .despues p{color:var(--muted)}
-.despues strong{color:var(--fg)}
+.despues strong{color:var(--fg);font-weight:600}
+.hero.landing .nota{text-align:center}
+.palabra{font:600 .9em/1 var(--mono);color:var(--fg);background:var(--card-2);border:1px solid var(--line-2);border-radius:6px;padding:3px 7px;letter-spacing:.06em}
+.btn.ancho{width:100%}
+.btn .ig{width:19px;height:19px}
 
-/* Historias */
-.cabeza{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:28px}
-.cabeza .lead{font-size:1rem}
-.carril{display:grid;grid-auto-flow:column;grid-auto-columns:min(72vw,270px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;padding:4px 20px 18px;margin:0 -20px;scrollbar-width:none}
-.carril::-webkit-scrollbar{display:none}
-.tarjeta{scroll-snap-align:start;position:relative;aspect-ratio:4/5;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--surface);padding:0;cursor:pointer;text-align:left;color:var(--fg);font:inherit}
-.tarjeta img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
-.tarjeta:hover img{transform:scale(1.03)}
-.tarjeta .pie{position:absolute;left:0;right:0;bottom:0;padding:60px 16px 16px;background:linear-gradient(180deg,transparent,rgba(3,8,22,.92) 55%)}
-.tarjeta .dato{font:800 1.25rem/1.05 var(--display);font-variation-settings:"wdth" 80;text-transform:uppercase}
-.tarjeta .extra{font-size:14px;color:var(--muted);margin-top:4px}
-.tarjeta .quien{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;font:700 12px/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
-.tarjeta .quien i{font-style:normal;flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-size:14px}
-.tarjeta .anillo{position:absolute;inset:0;border-radius:var(--radius);box-shadow:inset 0 0 0 2px rgba(76,179,245,.0);transition:box-shadow .2s}
-.tarjeta:focus-visible .anillo,.tarjeta:hover .anillo{box-shadow:inset 0 0 0 2px var(--accent)}
-.carril.videos{grid-auto-columns:min(58vw,220px)}
-.tarjeta.video{aspect-ratio:9/16}
-.tarjeta.video .pie{padding-top:90px}
-.tarjeta.video .cita{font:600 15px/1.3 var(--body);color:var(--fg)}
-.tarjeta.video .etiqueta{position:absolute;top:12px;left:12px;font:700 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:rgba(5,13,34,.78);border:1px solid var(--line);border-radius:999px;padding:7px 10px;color:var(--accent)}
-.mas{margin-top:26px;display:grid;gap:12px}
-/* Reproductor de entrevistas */
-.reproductor{position:fixed;inset:0;z-index:100;background:#02060f;display:none;place-items:center;padding:calc(64px + env(safe-area-inset-top)) 16px calc(90px + env(safe-area-inset-bottom))}
-.reproductor.abierto{display:grid}
-.reproductor video{max-width:100%;max-height:100%;width:auto;height:auto;border-radius:14px;background:#000}
-.reproductor .encabezado{position:absolute;top:calc(14px + env(safe-area-inset-top));left:16px;right:16px;display:flex;align-items:center;justify-content:space-between;font:700 13px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase}
-.reproductor .cerrar{width:44px;height:44px;border:0;background:transparent;color:#fff;font-size:30px;line-height:1;cursor:pointer;margin-right:-8px}
-.reproductor .abajo{position:absolute;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));display:flex;justify-content:center}
-.reproductor .abajo .btn{padding:14px 22px;font-size:15px}
-.mas li{list-style:none;display:grid;grid-template-columns:1fr;gap:4px 14px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line)}
-@media (min-width:760px){.mas li{grid-template-columns:220px 1fr}}
-.mas ul{padding:0;margin:0}
-.mas b{font-weight:700}
-.mas span{color:var(--muted)}
-
-/* Problema */
-.pasos{display:grid;gap:14px;margin-top:32px;counter-reset:p}
-.paso{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;gap:8px}
-.paso::before{counter-increment:p;content:"0" counter(p);font:700 13px/1 var(--mono);color:var(--accent);letter-spacing:.1em}
+.pasos{display:grid;gap:14px;counter-reset:p}
+.paso{background:var(--vidrio),var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:grid;gap:10px;align-content:start}
+.paso::before{counter-increment:p;content:"0" counter(p);font:500 13px/1 var(--mono);color:var(--acento);letter-spacing:.1em}
+.paso h3{text-transform:uppercase;font-weight:700;letter-spacing:-.02em;font-size:1.35rem}
 .paso p{color:var(--muted)}
-.remate{margin-top:28px;font:800 clamp(1.4rem,4vw,2rem)/1.05 var(--display);font-variation-settings:"wdth" 80;text-transform:uppercase}
-.remate span{color:var(--accent)}
+.remate{margin-top:44px;text-align:center;font:700 clamp(1.5rem,4.2vw,2.5rem)/1 var(--sans);text-transform:uppercase;letter-spacing:-.025em;color:var(--fg)}
+.item .ico svg{width:20px;height:20px;stroke:var(--acento);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.metodo h2,.memo h2{margin-top:14px}
+.cierre .nota{margin-top:16px}
 
-/* Método */
-.metodo{display:grid;gap:28px;align-items:start}
-.metodo .foto{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5}
-.metodo .foto img{width:100%;height:100%;object-fit:cover}
-.lista{display:grid;gap:22px;margin-top:28px}
-.item{display:grid;grid-template-columns:40px 1fr;gap:14px}
-.item .ico{width:40px;height:40px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);display:grid;place-items:center}
-.item .ico svg{width:20px;height:20px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.item p{color:var(--muted);margin-top:6px}
-
-/* Para quién */
-.dos{display:grid;gap:14px;margin-top:32px}
-.caja{border-radius:var(--radius);padding:24px;border:1px solid var(--line);background:var(--surface)}
-.caja h3{margin-bottom:14px}
-.caja ul{margin:0;padding:0;display:grid;gap:12px}
-.caja li{list-style:none;display:grid;grid-template-columns:22px 1fr;gap:10px;color:var(--muted)}
-.caja li::before{font:700 16px/1.4 var(--mono)}
-.caja.si li::before{content:"✓";color:var(--ok)}
-.caja.no{background:transparent}
-.caja.no li::before{content:"✕";color:var(--no)}
-
-/* Sobre Memo */
-.memo{display:grid;gap:28px;align-items:center}
-.memo .foto{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);aspect-ratio:1/1}
-.memo .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
-.memo p{color:var(--muted);margin-top:14px}
-.memo p strong{color:var(--fg)}
-
-/* Preguntas */
-details{border-top:1px solid var(--line);padding:6px 0}
-details:last-child{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:16px 0;font-weight:700;font-size:1.05rem}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font:700 22px/1 var(--mono);color:var(--accent);transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{color:var(--muted);padding:0 0 18px;max-width:700px}
-
-/* Cierre */
-.cierre{text-align:center}
-.cierre .lead{margin:18px auto 28px}
-.cierre .btn{min-width:min(100%,360px)}
-footer{padding:36px 0 110px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
-footer nav{display:flex;gap:18px}
-footer a{color:var(--muted);text-decoration:none}
-footer a:hover{color:var(--fg)}
-
-/* Barra fija en celular */
-.fija{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(5,13,34,0),rgba(5,13,34,.96) 35%);transform:translateY(110%);transition:transform .3s ease}
+.fija{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(10,11,15,0),rgba(10,11,15,.96) 35%);transform:translateY(110%);transition:transform .3s ease}
 .fija.ver{transform:none}
-.fija .btn{width:100%;padding:16px 20px}
-
-/* Aviso */
-.aviso{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);opacity:0;z-index:60;background:var(--fg);color:var(--accent-ink);font-weight:700;font-size:15px;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none;max-width:calc(100vw - 32px);text-align:center}
+.fija .btn{width:100%;padding:17px 20px}
+.aviso{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);opacity:0;z-index:120;background:#fff;color:#000;font-weight:600;font-size:15px;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none;max-width:calc(100vw - 32px);text-align:center}
 .aviso.ver{opacity:1;transform:translate(-50%,0)}
-
-/* Visor de historias */
-.visor{position:fixed;inset:0;z-index:100;background:#000;display:none;touch-action:none}
-.visor.abierto{display:block}
-.visor .barras{position:absolute;top:calc(10px + env(safe-area-inset-top));left:12px;right:12px;display:flex;gap:4px;z-index:3}
-.visor .barras i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.3);overflow:hidden}
-.visor .barras i b{display:block;height:100%;width:0;background:#fff}
-.visor .encabezado{position:absolute;top:calc(22px + env(safe-area-inset-top));left:12px;right:12px;display:flex;align-items:center;justify-content:space-between;z-index:3;font:700 13px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase}
-.visor .cerrar{width:44px;height:44px;border:0;background:transparent;color:#fff;font-size:30px;line-height:1;cursor:pointer;margin-right:-8px}
-.visor .medio{position:absolute;inset:0;display:grid;place-items:center;padding:calc(70px + env(safe-area-inset-top)) 0 calc(84px + env(safe-area-inset-bottom))}
-.visor .medio img,.visor .medio video{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:12px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
-.visor .zona{position:absolute;top:70px;bottom:84px;z-index:2;background:transparent;border:0;cursor:pointer}
-.visor .zona.atras{left:0;width:35%}
-.visor .zona.adelante{right:0;width:65%}
-.visor .abajo{position:absolute;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:4;display:flex;justify-content:center}
-.visor .abajo .btn{padding:14px 22px;font-size:15px}
+footer{padding-bottom:120px}
 
 @media (min-width:760px){
-  section{padding:96px 0}
-  .hero{padding:64px 0 80px}
+  .hero.landing{padding:132px 0 88px}
   .despues{grid-template-columns:1fr auto;align-items:center;padding:26px 30px}
   .pasos{grid-template-columns:repeat(3,1fr)}
-  .metodo{grid-template-columns:1fr 1.15fr;gap:56px}
-  .metodo .foto{position:sticky;top:90px}
-  .dos{grid-template-columns:1fr 1fr}
-  .memo{grid-template-columns:.9fr 1.1fr;gap:56px}
-  .carril{grid-auto-columns:260px;margin:0;padding:4px 0 18px}
   .fija{display:none}
   footer{padding-bottom:40px}
   .aviso{bottom:40px}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* Sin menú: logo al centro y botón a la derecha, como en el sitio */
+@media (min-width:1000px){ .top .logo{grid-column:2} .top .acciones{grid-column:3} }
 </style>
 </head>
 <body>
+<a class="salto" href="#inicio">Saltar al contenido</a>
 
-<header class="top">
+<header class="top" id="top">
   <div class="wrap">
-    <a href="#inicio" aria-label="Run & Lift, inicio"><img src="assets/marca/logo-run-lift-blanco.svg" alt="Run & Lift" width="120" height="28"></a>
-    <a class="mini js-ig" href="https://ig.me/m/memosilva.fit" target="_blank" rel="noopener">Escríbeme</a>
+    <a class="logo" href="#inicio" aria-label="Run & Lift, inicio"><img src="assets/marca/logo-run-lift-blanco.svg" alt="Run & Lift" width="120" height="28"></a>
+    <div class="acciones">
+      <a class="btn chico blanco js-ig" href="https://ig.me/m/memosilva.fit" target="_blank" rel="noopener">Escríbeme</a>
+    </div>
   </div>
 </header>
 
 <main id="inicio">
 
   <!-- Héroe + VSL -->
-  <section class="hero">
+  <section class="hero pagina landing brillo">
     <div class="wrap">
-      <span class="eyebrow">Coaching 1-1 con Memo Silva</span>
-      <h1>Entrenas duro y sigues atorado. <span class="acento">No es falta de esfuerzo.</span></h1>
+      <span class="eyebrow etq">Coaching 1-1 con Memo Silva</span>
+      <h1>Entrenas duro y sigues atorado. <span class="degradado">No es falta de esfuerzo.</span></h1>
       <p class="lead">Casi siempre es falta de dirección: nadie te calculó tus umbrales, así que entrenas contra un ritmo que te inventaste. En este video te explico cómo lo resolvemos con corredores y atletas de Hyrox.</p>
 
       <div class="vsl" id="vsl">
@@ -245,7 +110,7 @@ footer a:hover{color:var(--fg)}
         <p><strong>Cuando termines el video,</strong> mándame <span class="palabra js-palabra">VIDEO</span> por Instagram y dime qué fue lo que más te hizo sentido. Con eso mi equipo te escribe para agendar una llamada.</p>
         <div>
           <a class="btn ancho js-ig" href="https://ig.me/m/memosilva.fit" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            <svg class="ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
             Escribir por Instagram
           </a>
         </div>
@@ -260,51 +125,65 @@ footer a:hover{color:var(--fg)}
       <div class="cabeza">
         <div>
           <span class="eyebrow">Resultados</span>
-          <h2 style="margin-top:12px">Atletas que se <span class="acento">desatoraron</span></h2>
+          <h2>Atletas que se <span class="degradado">desatoraron</span></h2>
         </div>
         <p class="lead">En sus palabras: un minuto con cada uno. Súbele al volumen.</p>
       </div>
       <div class="carril videos" id="entrevistas"></div>
+      <div class="control" data-carril="entrevistas">
+        <div class="progreso"><b></b></div>
+        <div class="flechas">
+          <button type="button" data-dir="-1" aria-label="Anteriores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+          <button type="button" data-dir="1" aria-label="Siguientes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
 
-      <div class="cabeza" style="margin:44px 0 22px">
+  <section class="sep">
+    <div class="wrap">
+      <div class="cabeza">
         <div>
           <span class="eyebrow">Historias</span>
-          <h2 style="margin-top:12px">Los números <span class="acento">de cada uno</span></h2>
+          <h2>Los números <span class="degradado">de cada uno</span></h2>
         </div>
         <p class="lead">Toca una historia para verla completa. Son sus palabras.</p>
       </div>
-      <div class="carril" id="carril"></div>
-
-      <div class="mas">
-        <ul>
-          <li><b>Rodrigo Zazueta</b><span>Llegó al 10&nbsp;% de grasa en 5 meses y terminó el Maratón CDMX.</span></li>
-          <li><b>Jimena Tamez</b><span>Nunca había corrido y no le gustaba correr. Terminó su primer Hyrox.</span></li>
-          <li><b>Miranda Pérez</b><span>Terminó su medio maratón sin detenerse. Ahora va por metas más grandes.</span></li>
-        </ul>
+      <div class="carril" id="historias"></div>
+      <div class="control" data-carril="historias">
+        <div class="progreso"><b></b></div>
+        <div class="flechas">
+          <button type="button" data-dir="-1" aria-label="Anteriores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+          <button type="button" data-dir="1" aria-label="Siguientes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Por qué te atoras -->
-  <section class="sep">
+  <section class="sep brillo">
     <div class="wrap">
-      <span class="eyebrow">Por qué te atoras</span>
-      <h2 style="margin-top:12px;max-width:820px">Hiciste todo y no pasó nada. Esto es lo que <span class="acento">suele estar pasando.</span></h2>
+      <div class="cabeza">
+        <div>
+          <span class="eyebrow etq">Por qué te atoras</span>
+          <h2>Hiciste todo y no pasó nada. Esto es lo que <span class="degradado">suele estar pasando.</span></h2>
+        </div>
+      </div>
       <div class="pasos">
-        <div class="paso">
+        <div class="paso revelar">
           <h3>Entrenas contra un ritmo inventado</h3>
           <p>La intensidad debería ser un porcentaje de tu umbral, no un número que viste en internet ni el que le funcionó a alguien más.</p>
         </div>
-        <div class="paso">
+        <div class="paso revelar">
           <h3>Todo se siente igual de intenso</h3>
           <p>Sin umbrales, cualquier sesión dura parece válida. Haces demasiado de lo mismo y el cuerpo deja de responder. Hay veces que progresas más haciendo un poquito menos.</p>
         </div>
-        <div class="paso">
+        <div class="paso revelar">
           <h3>Nadie está viendo tus datos</h3>
           <p>El plan del reloj, el de ChatGPT o una clase grupal no se ajustan a tu semana. Y un coach con demasiados clientes no alcanza a ver lo que tú no ves.</p>
         </div>
       </div>
-      <p class="remate">El problema casi nunca es el volumen. <span>Es la dirección.</span></p>
+      <p class="remate">El problema casi nunca es el volumen. <span class="neon">Es la dirección.</span></p>
     </div>
   </section>
 
@@ -313,22 +192,22 @@ footer a:hover{color:var(--fg)}
     <div class="wrap metodo">
       <div class="foto"><img src="assets/fotos/memo-hyrox-sled.jpg" alt="Memo Silva empujando el sled en Hyrox" loading="lazy" width="933" height="1400"></div>
       <div>
-        <span class="eyebrow">Cómo trabajamos</span>
-        <h2 style="margin-top:12px">Un plan hecho <span class="acento">para ti</span>, ajustado cada semana</h2>
+        <span class="eyebrow etq">Cómo trabajamos</span>
+        <h2>Un plan hecho <span class="degradado">para ti</span>, ajustado cada semana</h2>
         <div class="lista">
-          <div class="item">
+          <div class="item revelar">
             <span class="ico"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
             <div><h3>Tus umbrales, tus ritmos</h3><p>Calculamos tus zonas y ritmos a partir de tu umbral. Cada sesión trae una nota con el porqué del estímulo, para que tú también vayas aprendiendo.</p></div>
           </div>
-          <div class="item">
+          <div class="item revelar">
             <span class="ico"><svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg></span>
             <div><h3>Running y fuerza en una sola semana</h3><p>Un solo plan que acomoda la carrera y el gimnasio según tus días, tu trabajo y tus viajes. La fuerza se mide por grupo muscular para que no pierdas músculo mientras corres.</p></div>
           </div>
-          <div class="item">
+          <div class="item revelar">
             <span class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 3v4M16 3v4M4 10h16M9 14l2 2 4-4"/></svg></span>
             <div><h3>Check-in cada semana</h3><p>Revisamos cómo te sentiste y lo que registraste, y ajustamos. Si algo duele o la semana se complica, el plan se mueve contigo.</p></div>
           </div>
-          <div class="item">
+          <div class="item revelar">
             <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3c4 4 6 7 6 10a6 6 0 0 1-12 0c0-3 2-6 6-10z"/></svg></span>
             <div><h3>Nutrición y estrategia de carrera</h3><p>Metas y menú en tu app. Para la carrera: carga de carbohidratos en gramos por kilo y geles que ensayas antes del día.</p></div>
           </div>
@@ -340,9 +219,13 @@ footer a:hover{color:var(--fg)}
   <!-- Para quién -->
   <section class="sep">
     <div class="wrap">
-      <span class="eyebrow">Para quién es</span>
-      <h2 style="margin-top:12px">Esto es para ti <span class="acento">si…</span></h2>
-      <div class="dos">
+      <div class="cabeza">
+        <div>
+          <span class="eyebrow etq">Para quién es</span>
+          <h2>Esto es para ti <span class="degradado">si…</span></h2>
+        </div>
+      </div>
+      <div class="dos revelar">
         <div class="caja si">
           <h3>Sí es para ti</h3>
           <ul>
@@ -361,7 +244,7 @@ footer a:hover{color:var(--fg)}
           </ul>
         </div>
       </div>
-      <p class="nota" style="font-size:16px;margin-top:20px">Si no es para ti, te lo voy a decir en la llamada.</p>
+      <p class="nota centro" style="font-size:16px;margin-top:22px">Si no es para ti, te lo voy a decir en la llamada.</p>
     </div>
   </section>
 
@@ -370,52 +253,441 @@ footer a:hover{color:var(--fg)}
     <div class="wrap memo">
       <div class="foto"><img src="assets/fotos/memo-hyrox-lunges.jpg" alt="Memo Silva compitiendo en Hyrox" loading="lazy" width="1400" height="933"></div>
       <div>
-        <span class="eyebrow">Quién te entrena</span>
-        <h2 style="margin-top:12px">Soy Memo Silva</h2>
+        <span class="eyebrow etq">Quién te entrena</span>
+        <h2>Soy <span class="degradado">Memo Silva</span></h2>
         <p>Entreno en línea a corredores y atletas de Hyrox, y compito en Hyrox y ATHX. Explico el porqué del entrenamiento en mi podcast <strong>Más Allá del Fitness</strong> y en Instagram.</p>
         <p>Trabajo con un número limitado de atletas, porque la única forma de ver lo que tú no ves es revisar tus datos de verdad, cada semana.</p>
       </div>
     </div>
   </section>
 
-  <!-- Preguntas -->
-  <section class="sep">
+  <!-- Testimonios escritos -->
+  <section class="sep" id="testimonios">
     <div class="wrap">
-      <span class="eyebrow">Preguntas</span>
-      <h2 style="margin:12px 0 24px">Lo que me preguntan antes de empezar</h2>
-      <details>
-        <summary>¿Qué pasa después de que te escribo?</summary>
-        <p>Mi equipo te contesta por Instagram, te hace un par de preguntas sobre tu objetivo y agenda contigo una llamada para ver tu caso.</p>
-      </details>
-      <details>
-        <summary>¿Necesito experiencia?</summary>
-        <p>No. Jimena nunca había corrido y terminó su primer Hyrox. Lo que sí necesitas es constancia para registrar tus entrenamientos y hacer el check-in.</p>
-      </details>
-      <details>
-        <summary>¿En cuánto tiempo voy a ver resultados?</summary>
-        <p>Con una buena estructura se progresa rápido. Si no es en 12 semanas, tal vez son 16. No te voy a prometer un tiempo en un número de semanas.</p>
-      </details>
-      <details>
-        <summary>¿Me sirve si viajo o tengo poco tiempo?</summary>
-        <p>Sí. El plan se ajusta a tu agenda. Polo viaja seguido por trabajo y entrena en hoteles o sin equipo cuando hace falta.</p>
-      </details>
-      <details>
-        <summary>¿Cuánto cuesta?</summary>
-        <p>Lo platicamos en la llamada, cuando sepamos qué necesitas.</p>
-      </details>
+      <div class="cabeza">
+        <div>
+          <span class="eyebrow">Testimonios</span>
+          <h2>Lo que me <span class="degradado">escribieron</span></h2>
+        </div>
+        <p class="lead"><span class="js-n-testimonios">17</span> atletas, en sus propias palabras.</p>
+      </div>
+      <!-- TESTIMONIOS:INICIO -->
+      <div class="testimonios">
+      <article class="testimonio revelar con-fotos" id="rodrigo-zazueta">
+        <div class="fotos">
+          <figure class="ancha-f"><img src="assets/testimonios/rodrigo-zazueta-antes-despues.jpg" width="900" height="730" alt="Rodrigo Zazueta antes y después de 5 meses de coaching" loading="lazy"><figcaption>5 meses: del inicio al 10 % de grasa</figcaption></figure>
+        </div>
+        <div class="texto">
+          <span class="que">Composición y maratón · Rodrigo Zazueta</span>
+          <h3>Del 10 % de grasa a su primer maratón</h3>
+          <p>A inicios de 2022 decidí contratar un Coaching 1-1 con el objetivo de mejorar mi calidad de vida, enfocado en una vida fitness. No había tenido una experiencia previa contratando a un coach. Decidí entrenar con Memo porque me lo recomendó mi <em>roomie</em>, que lo conocía del gimnasio donde trabajaba, UnderCover. Mi objetivo inicial era bajar mi porcentaje de grasa al 10 % y tener un abdomen marcado y visible. Después de 5 meses, logré alcanzar el objetivo físico que se puede ver en el antes y después.</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <figure class="en-texto"><img src="assets/testimonios/rodrigo-zazueta-maraton.jpg" width="900" height="900" alt="Rodrigo Zazueta con su medalla del Maratón de la Ciudad de México 2023: 42.94 km en 4:02:24" loading="lazy"><figcaption>Maratón CDMX 2023 · 4:02:24</figcaption></figure>
+              <p>Una vez alcanzado mi objetivo inicial de composición corporal, cambiamos el enfoque a una preparación para el Maratón de la CDMX en 2023. Durante todo ese año, Memo me ayudó a estructurar mi entrenamiento tanto de fuerza como de carrera, para no descuidar ninguna área. Al final del año de entrenamiento, completé mi primer maratón, el Maratón de la Ciudad de México, en 4:02.</p>
+              <p>Mi entorno social me ha acompañado y apoyado en todo el proceso. Durante este tiempo, considero que obtuve una muy buena dirección de nutrición que sigo actualmente. En la parte de fuerza, logré tonificar con un programa estructurado y progresivo, y en la parte de <em>running</em>, Memo me ayudó a completar mi primer maratón, aunque no se logró el objetivo mayor de Sub-4 por solo 2 minutos.</p>
+              <blockquote>“Creo que vale mucho la pena invertir en un acompañamiento como este, ya que te ayuda a evitar el proceso de adivinar si estás haciendo bien las cosas o no. Recomendaría contratar a Memo para que les brinde ese acompañamiento que hace toda la diferencia.”</blockquote>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="testimonio revelar con-fotos" id="jose-canales">
+        <div class="fotos">
+          <figure class="ancha-f"><img src="assets/testimonios/jose-canales.jpg" width="720" height="600" alt="José Canales con su medalla al terminar una carrera" loading="lazy"></figure>
+        </div>
+        <div class="texto">
+          <span class="que">Fuerza y ultra · José Canales</span>
+          <h3>Sin elegir entre vivir su vida o entrenar</h3>
+          <p>Siempre fui disciplinado con el entrenamiento, pero sentía que podía dar más si tenía una guía profesional. Quería estructura, enfoque y resultados más específicos. Entrenar solo ya no era suficiente para llevar mi rendimiento al siguiente nivel.</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <p>Había probado entrenar en gimnasios con distintos coaches, rutinas genéricas de internet y programas enfocados solo en fuerza o solo en cardio. Ninguno estaba adaptado a mi vida como atleta híbrido. Terminaba estancado, lesionado o sin saber si lo que hacía realmente me acercaba a mis metas.</p>
+              <p>Lo que me llamó la atención de Memo fue su enfoque híbrido: combinar fuerza, resistencia y rendimiento sin entrenar horas y horas. Además, ver cómo preparaba atletas que podían enfrentar retos como un ultra sin perder fuerza me convenció de que entendía perfecto lo que yo buscaba.</p>
+              <p>Mis objetivos eran claros: ser más fuerte y rápido sin dejar de rendir en fútbol, correr o powerlifting. También quería prevenir lesiones, mejorar mi movilidad y mantener un entrenamiento constante sin sentirme saturado.</p>
+              <p>Desde que comenzamos a entrenar a inicios de 2024 al día de hoy he logrado pasar de 330 lbs a 500 lbs en peso muerto, de 195 lbs a 285 lbs en press de banca, y de 270 lbs a 385 lbs en sentadilla, una milla abajo de 6 minutos y completar el Ultra Coahuila de 50 km, siendo este último uno de los grandes retos que nos planteamos.</p>
+              <p>Con un plan personalizado y una nutrición bien diseñada, lo logramos. Terminé el ultra fuerte, sin molestias y con una recuperación rápida. Haber corrido un 21K y dos semanas después completar los 50 km sin problemas físicos fue una prueba contundente de que el proceso funciona al 100%.</p>
+              <p>Hoy me siento más atlético, más resistente y con más confianza. Entreno con propósito y he aprendido a escuchar mi cuerpo: sé cuándo apretar y cuándo aflojar. Además, la personalización y el seguimiento han sido clave, porque el plan siempre se ajusta a mis semanas, viajes y hasta al futbol, sin tener que elegir entre vivir mi vida o entrenar.</p>
+              <p>Ahora quiero seguir compitiendo en retos híbridos, mantener un físico funcional y construir una mentalidad cada vez más fuerte. Sueño con seguir avanzando en ultras y retos mayores, y sé que con este proceso lo vamos a lograr.</p>
+              <blockquote>“Si alguien está considerando trabajar con Memo, le diría que lo haga sin dudar. No es solo entrenamiento, es una guía completa para sacar lo mejor de ti sin quemarte en el intento. Si tienes una meta grande —un ultra, un reto híbrido, o simplemente mejorar tus tiempos mientras progresas en el gimnasio— este tipo de coaching hace toda la diferencia.”</blockquote>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="testimonio revelar con-fotos" id="alfonso-quevedo">
+        <div class="fotos">
+          <figure class="ancha-f"><img src="assets/testimonios/alfonso-quevedo-hyrox.jpg" width="720" height="670" alt="Alfonso Quevedo frente a la pantalla de Hyrox Dallas con su tiempo de 1:28:03" loading="lazy"><figcaption>Hyrox Dallas · 1:28:03</figcaption></figure>
+        </div>
+        <div class="texto">
+          <span class="que">Hyrox · Alfonso Quevedo</span>
+          <h3>Entrenar con propósito, no por entrenar</h3>
+          <p>Entrenaba mucho, pero sentía que podía rendir mejor. Me hacía falta estructura, dirección y un plan bien pensado que me ayudara a mejorar mi rendimiento sin lesionarme y con objetivos claros. Sabía que el esfuerzo estaba ahí, pero no siempre tenía la certeza de que estaba entrenando de la mejor forma.</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <p>Había pasado por gimnasios, clases grupales y entrenamientos por mi cuenta. Me mantenía activo, pero muchas veces entrenaba sin una estrategia clara y sin saber si realmente estaba progresando o solo acumulando cansancio.</p>
+              <p>Decidí entrenar con Memo porque desde el inicio sentí confianza. Me gustó que entendiera lo que yo buscaba y que no fuera de esos coaches que solo exigen sin escuchar. Desde el principio sentí que había un plan real, un seguimiento constante y una visión clara del proceso.</p>
+              <p>Mis objetivos eran mejorar mi condición física, bajar grasa, ganar fuerza y resistencia, y prepararme de forma seria para competencias como Hyrox y pruebas de fondo, siempre cuidando mi salud. Durante el proceso logré avances muy claros: mejoré mi resistencia, mi fuerza y mi capacidad física general.</p>
+              <p>Pude competir en Hyrox con un desempeño notablemente mejor que el año anterior y complementar esa preparación con pruebas de fondo: corrí un 5K en 24:12, un 10K en 50:20 y completé un medio maratón en 2:03:25, manteniendo un ritmo constante y cerrando fuerte a pesar del cansancio. Todo este trabajo me dio una base física mucho más sólida y completa.</p>
+              <p>Como en cualquier proceso, hubo momentos complicados: lesiones, cansancio y retos emocionales. Pero siempre se hicieron ajustes. Nunca se forzó el entrenamiento y siempre se priorizó escuchar al cuerpo, lo cual marcó una gran diferencia.</p>
+              <p>Hoy mi objetivo es seguir mejorando mi rendimiento, llegar más fuerte a las próximas competencias de Hyrox, pulir detalles y mantener un equilibrio entre rendimiento, salud y constancia a largo plazo.</p>
+              <p>La principal diferencia que veo en Memo frente a otros entrenadores es que le importa la persona, no solo el rendimiento. Hay seguimiento real, ajustes constantes y una visión a largo plazo. No se trata de entrenar por entrenar, sino de entrenar con propósito.</p>
+              <blockquote>“A cualquiera que esté pensando en contratar sus servicios le diría que, si busca un proceso serio, personalizado y sostenible, con resultados reales tanto en rendimiento como en salud, vale totalmente la pena. No solo entrenas más fuerte: aprendes a entrenar mejor.”</blockquote>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="testimonio revelar con-fotos" id="francisco">
+        <div class="fotos">
+          <figure class="ancha-f"><img src="assets/testimonios/francisco.jpg" width="900" height="617" alt="Francisco, papá de Memo, sonriendo y saludando durante una carrera" loading="lazy"></figure>
+        </div>
+        <div class="texto">
+          <span class="que">Maratón · Francisco, mi papá</span>
+          <h3>A los 63 años, su mejor marca y su pase a Boston</h3>
+          <p>Mi papá corrió su primer maratón a los 52 años. En su cuarto maratón, en Londres, hizo 3:47, tiempo para calificar a Boston en su edad, pero por el recorte de ese año se quedó fuera. Ahí me pidió ayuda para entrenarlo. Esto es lo que escribió:</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <p>Uno de los factores clave en mi proceso fue el apego total al programa. Entendí que lo verdaderamente importante no es solo el entrenamiento, sino el ciclo completo de preparación: alimentación, descanso, mentalidad… incluso considerando todos los imprevistos de salud o trabajo que pueden surgir en el camino.</p>
+              <p>Durante todo el proceso, cuando surgían dudas, siempre conté con la disposición de Memo para resolverlas. Ya fuera a través de videollamadas, ajustes al plan o simplemente para darme claridad, reafirmar la confianza y reducir la ansiedad, su acompañamiento fue constante.</p>
+              <p>Mi principal logro con este proceso fue completar el Maratón de Valencia en 3:34:26, mejorando mi mejor marca previa en Londres 2023 (3:47:01). Con este resultado, logré asegurar mi clasificación al Maratón de Boston y abrir la posibilidad de completar los Six Majors.</p>
+              <p>Pero más allá del tiempo, lo más importante ha sido el cambio de mentalidad. Hoy entiendo que desarrollar una mentalidad de alto rendimiento no solo impacta en lo físico, sino también en lo mental, y se refleja en todos los ámbitos de la vida: trabajo, familia y día a día.</p>
+              <blockquote>“Si alguien está donde yo estaba antes de empezar, le diría esto: no hay límites. Hoy, a mis 63 años, he logrado mis mejores marcas y mi mejor forma física.”</blockquote>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="testimonio revelar con-fotos" id="annie-buentello">
+        <div class="fotos">
+          <figure class="ancha-f"><img src="assets/testimonios/annie.jpg" width="900" height="534" alt="Annie Buentello sonriendo mientras corre" loading="lazy"></figure>
+        </div>
+        <div class="texto">
+          <span class="que">Maratón · Annie Buentello</span>
+          <h3>A Boston con 15 km como su carrera más larga</h3>
+          <p>Annie corrió su primer maratón en 2023, en 3 h 58 min. Después se puso una meta: calificar a Boston. El tiempo de calificación era de 3 h 30 min, pero por la demanda para 2025 hubo un recorte de 6 min 51 s, así que el objetivo quedó en 3 h 23 min o menos para asegurar el lugar.</p>
+          <details class="completo"><summary><span class="abrir">Lee su historia completa</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <blockquote>“Después de vivir un maratón mi objetivo era claro: sabía que podía dar mucho más, quería explotar mi potencial y quería una meta ambiciosa… Boston.”</blockquote>
+              <blockquote>“Definitivamente nunca me imaginé que mi entrenamiento se iba a ver así. Mi familia y amigos cercanos me apoyaban, pero cuando le contaba a la gente en general que quería Boston, todos me dijeron que no me presionara, que era bajarle demasiado tiempo y que probablemente no iba a salir. Yo veía a todos en sus ciclos de maratón, haciendo tiradas de 25 a 30 kilómetros, y aunque yo me sentía bien, realmente no sabía si lo que estaba haciendo me iba a dar el tiempo que buscaba.”</blockquote>
+              <p>Lo más difícil de esta preparación fue que Annie es instructora de indoor cycling en Síclo y da cinco clases a la semana (de lunes a jueves y los sábados); además, de vez en cuando cubre otras clases. Sus clases no eran negociables, así que quedaba muy poco espacio para acomodar carreras, sesiones de fuerza y su recuperación. Para que el plan funcionara, me enfoqué en tres cosas:</p>
+              <ol><li>Priorizar fuerza básica: pocos sets, pocas repeticiones y pesos altos.</li><li>Incluir pliométricos, que mejoran la economía de carrera y reducen las lesiones por sobreuso sin aumentar el volumen de carrera.</li><li>Planear las sesiones de calidad cuando no hubiera una clase antes, para acumular trabajo a buenos ritmos, y aprovechar la fatiga de las clases de bicicleta como pre-fatiga para acortar las carreras largas y practicar el ritmo de maratón.</li></ol>
+              <p>Conforme avanzamos, la recuperación y la fatiga acumulada empezaron a pesar. Intentar una carrera de 30 kilómetros en ese contexto habría sido un error grave. Su carrera más larga terminó siendo de 15 kilómetros, después de una clase de 50 minutos. Al final, corrió el Maratón de Monterrey en 3 h 20 min y cumplimos el objetivo.</p>
+              <blockquote>“Este logro no fue solo un tiempo: me dio confianza, me dio certeza y me hizo amar más el deporte. La gente se sorprende de cómo llevé mi entrenamiento, pero yo no podría estar más feliz de confiar en una persona que realmente sabe y que entendió perfecto que mi entrenamiento no se podía ver como el de los demás. Hoy es lo que más valoro: un coach personalizado que realmente se preocupó y se ocupó de cada una de las áreas de mi vida para poder lograr mi objetivo.”</blockquote>
+              <p class="nota">Ojo: esto no es un método nuevo ni una sugerencia de que así deba ser la carrera más larga de un maratonista. Es un caso muy particular que muestra la importancia de conocer los estímulos necesarios para lograr las adaptaciones que buscas.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="testimonio revelar con-fotos" id="christian-quezada">
+        <div class="fotos">
+          <figure class="ancha-f"><img src="assets/testimonios/christian-quezada-703.jpg" width="720" height="520" alt="Christian Quezada con su medalla de finisher del Ironman 70.3" loading="lazy"><figcaption>Ironman 70.3</figcaption></figure>
+        </div>
+        <div class="texto">
+          <span class="que">Ironman 70.3 · Christian Quezada</span>
+          <h3>Fuerza real para el endurance</h3>
+          <p>La decisión de contratar un coach surgió de mi necesidad por incrementar fuerza y potencia en mis entrenamientos de endurance. Sentía que no tenía el conocimiento técnico suficiente para combinar ambos estímulos, y ya que contaba con una entrenadora de resistencia, pensé: si ya estoy en manos de una experta, ¿por qué no hacerlo también con la fuerza?</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <p>Mi experiencia previa en gimnasios no fue la mejor. Muchas veces se convierten en círculos cerrados donde los que somos nuevos o estamos en fase de adaptación no somos bienvenidos. Se genera un ambiente poco empático con quienes tienen menos conocimiento técnico. Además, sentía que los entrenadores estaban muy enfocados solo en la fuerza, sin considerar cómo esa fuerza se aplica en la vida diaria o en otros deportes.</p>
+              <p>Antes de trabajar contigo, probé muchas cosas: CrossFit, Heat Beat, rutinas de apps, rutinas creadas por IA… y ninguna logró resolver el verdadero problema: cómo combinar eficazmente la fuerza con el endurance.</p>
+              <p>Un viejo amigo de la primaria me encontró en redes y me recomendó tu podcast. Escuché el episodio con Milo Flores (#68), y me sorprendió no solo la parte técnica sobre los estímulos del running, sino también la empatía y profundidad con la que abordas el fitness. Ahí entendí que eras alguien capaz de ver más allá de la superficie.</p>
+              <p>Cuando te contacté y empezamos a trabajar, confirmé que eras alguien estructurado: con agenda, contrato, reglas claras y objetivos bien justificados. Eso no es común, ni en la vida ni en el mundo del deporte.</p>
+              <p>Mi objetivo al comenzar era simple: sentirme fuerte para tener más potencia en mis entrenamientos de resistencia. Pero lo que me limitaba era la falta de claridad: no sabía cómo combinar cargas de fuerza con mis sesiones de running. Las rutinas que me daban eran muy básicas, y cuando intenté avanzar por mi cuenta, no encontré a nadie que entendiera ese equilibrio entre fuerza y resistencia.</p>
+              <p>Mis principales frustraciones en ese momento eran:</p>
+              <ul><li>No entender qué ejercicios debía hacer según el tipo de competencia.</li><li>No tener a alguien que me guiara desde la empatía, entendiendo que esto no es mi trabajo, sino mi mejor distracción.</li><li>Sentirme incómodo en ambientes de gimnasio poco empáticos.</li></ul>
+              <p>¿Logré mis objetivos? Sí. Los resultados se vieron reflejados claramente en el 70.3 de Monterrey, donde evaluamos el progreso.</p>
+              <p>Hoy, mis objetivos han evolucionado. Me gustaría tornear más mi cuerpo a nivel estético, lograr mayor definición muscular, mantener mi fuerza y seguir usándola para potenciar mi rendimiento y mejorar mi recuperación. He visto de forma tangible que la fuerza acelera la recuperación y reduce el desgaste muscular, especialmente después de competencias.</p>
+              <p>Además, me ha ayudado mentalmente: me siento más seguro en mi cuerpo, y el proceso de adaptación después de una cirugía ha sido mucho más positivo gracias a este trabajo. Hoy entiendo que la fuerza regenera y prolonga la calidad de vida.</p>
+              <p>¿Lo que más valoro del proceso? El seguimiento. Estás presente, atento, y eso hace toda la diferencia.</p>
+              <blockquote>“A alguien que esté pensando en contratarte le diría: Lo que Memo ofrece se siente y se ve, no solo en el deporte, sino en la construcción de hábitos reales. Es una experiencia que genera compromiso y transformación.”</blockquote>
+              <p>Y, a pesar de que mi trabajo demanda muchas horas, uno de los aspectos que más me satisface es cómo el entrenamiento se adapta a mi agenda: ya sea laboral, personal o de viajes, tu capacidad de empatizar y ajustarte a cada situación hace que todo sea sostenible. Entrenar contigo ha sido, sin duda, una de las decisiones más satisfactorias que he tomado.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="testimonio revelar con-fotos" id="edgar-tello">
+        <div class="fotos">
+          <figure class="ancha-f"><img src="assets/testimonios/edgar-tello-antes-despues.jpg" width="900" height="730" alt="Edgar Tello antes y después de 7 meses de coaching, de frente" loading="lazy"><figcaption>7 meses: antes y después</figcaption></figure>
+        </div>
+        <div class="texto">
+          <span class="que">Composición y bienestar · Edgar Tello</span>
+          <h3>Me encontró por el podcast</h3>
+          <p>Decidí contratar un entrenador personal por la falta de resultados después de intento tras intento por perder peso. En mi experiencia anterior, aunque tuve experiencias variadas, en ambos casos los entrenadores fueron de comentarios como: “come mucho atún y carne, entrena pesado siempre”.</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <figure class="en-texto"><img src="assets/testimonios/edgar-tello-espalda.jpg" width="900" height="730" alt="Edgar Tello antes y después de 7 meses de coaching, de espalda" loading="lazy"><figcaption>De espalda</figcaption></figure>
+              <p>Decidí entrenar con Memo al escuchar su podcast. Creo que mucha de la gente no nos animamos a dar un siguiente paso en ese cambio el día de hoy; lo posponemos para mañana o el siguiente lunes. Cuando escuché el podcast me sorprendí de escuchar lo que yo vivía, pensaba y hacía, pero verbalizado en capítulos por ciertas personas como invitados. Eso me hizo sentir una conexión con esa forma de pensar y de trabajar. El mismo día que me metí a ver informes sobre Memo, fue el mismo día que agendé mi llamada para obtener información y fue el mismo día que dije SÍ al plan 1-1.</p>
+              <p>Me di cuenta de que esto es así: no necesitas un día más para cambiar y decidir sentirte mejor. Mi objetivo al empezar era “ponerme mamado”. Ahora deseo mantener mi estilo de vida saludable y continuar con esa sensación de bienestar física y mentalmente. El físico vendrá en consecuencia. El resultado en estos 7 meses se ha notado en los números, en el espejo y en cómo me siento.</p>
+              <p>La principal diferencia que veo del coaching 1-1 comparado con otros entrenadores es el conjunto de entrenamiento con el plan de nutrición: saber lo que vas a necesitar comer para poder optimizar el entrenamiento en conjunto con los objetivos buscados.</p>
+              <blockquote>“Desde un punto de vista personal, les recomendaría que escuchen el podcast si es que están dudando la idea de contratar sus servicios.”</blockquote>
+              <a class="mas-link" href="/podcast/">Escucha el podcast</a>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="testimonio revelar con-fotos" id="cristina-leon">
+        <div class="fotos">
+          <figure class="ancha-f"><img src="assets/testimonios/cristina-leon.jpg" width="900" height="725" alt="Cristina León haciendo una pose de bíceps en un jardín" loading="lazy"></figure>
+        </div>
+        <div class="texto">
+          <span class="que">Maratón y fuerza · Cristina León</span>
+          <h3>Ahora come para rendir</h3>
+          <p>Siempre he creído que, si quieres hacer las cosas bien y lograr tus objetivos, necesitas la guía de un coach. Esa fue mi razón para buscar apoyo cuando decidí empezar a correr sin dejar de progresar en el gimnasio. El plan era puro volumen, con enfoque casi exclusivo en carrera y pliometría. Desde el primer mes noté varias red flags, pero decidí darle tres meses… hasta que confirmé que ese no era el camino.</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <p>Ahí fue cuando llegué contigo, Memo. Escucho tu podcast desde hace tiempo, y sabía que tenías tanto la experiencia como el conocimiento que este tipo de entrenamiento requiere. Desde el inicio noté la diferencia.</p>
+              <p>Mi objetivo era claro: sumar una nueva actividad más allá de las pesas, que ya me tenían aburrida, pero sin dejarlas nunca. También quería cambiar el foco de “verme delgada” a entrenar por rendimiento. Curiosamente, al cambiar el enfoque, logré también una gran recomposición corporal.</p>
+              <p>Lo que más me limitaba antes era mi obsesión por no subir de peso o grasa, lo cual me tenía constantemente cansada y frustrada por no lograr bajar mi % de grasa.</p>
+              <p>Hoy puedo decir que superé todo eso. Me siento fuerte, rindo mucho más, y ahora como para rendir, no solo para verme bien —¡y eso me cambió la vida!</p>
+              <p>Este año decidí correr mi primer medio maratón y un maratón completo, y lo estoy cumpliendo. En lo físico, sigo mejorando, aunque ya no es mi prioridad.</p>
+              <p>Lo que ha sido clave para lograr estos resultados ha sido la adaptabilidad: poder ajustar el entrenamiento a mis horarios, a los lugares donde entreno, a mis viajes y vacaciones. Nunca me siento atrapada en una rutina que me robe la vida.</p>
+              <p>Hoy mi mentalidad es completamente diferente. Disfruto cada avance, acepto los días difíciles sin frustrarme, y entiendo que el progreso no siempre se ve lineal… pero todo suma.</p>
+              <blockquote>“A quien esté considerando entrenar contigo le diría: ¡No lo pienses ni un segundo! Es un entrenamiento retador, sí… pero también altamente satisfactorio, porque no solo cambia tu cuerpo —cambia tu mentalidad y tu relación con el ejercicio y la comida.”</blockquote>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="testimonio revelar con-fotos" id="abraham-ibarra">
+        <div class="fotos">
+          <figure class="ancha-f"><img src="assets/testimonios/abraham-ibarra.jpg" width="760" height="560" alt="Abraham Ibarra con su medalla del Medio Maratón de Veracruz" loading="lazy"><figcaption>Medio Maratón Veracruz · 2:09:53</figcaption></figure>
+        </div>
+        <div class="texto">
+          <span class="que">Medio maratón · Abraham Ibarra</span>
+          <h3>33 minutos menos en el medio maratón</h3>
+          <p>Siempre me ha gustado trabajar con guía profesional. Aunque hay mucha información en internet, sé que cada persona es diferente y que un enfoque personalizado es clave para obtener mejores resultados, especialmente cuando se trata de empezar un nuevo deporte, como el running.</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <p>Mi experiencia previa con entrenadores fue buena; de cada uno aprendí algo. Sin embargo, su conocimiento estaba más enfocado en el gimnasio “tradicional”. Ninguno tenía experiencia en entrenamientos híbridos. En México, este enfoque no está muy desarrollado o no es fácil encontrar entrenadores especializados en este tema.</p>
+              <p>Desde que empecé a correr como complemento del entrenamiento de fuerza, descubrí el término “atleta híbrido” y supe que eso era lo que quería. Al buscar entrenadores, tuve charlas con algunos extranjeros, pero no confié en sus métodos. Entonces encontré la cuenta en Instagram de Memo y algunos episodios de su podcast Más Allá del Fitness. Eso me convenció de que él podía ser una buena guía, algo que confirmé en nuestra primera videollamada. Me gusta mucho su forma de trabajar y me siento muy cómodo con ella.</p>
+              <p>Cuando comenzamos a entrenar en mayo, mi objetivo era claro: combinar fuerza y running para completar mi primer medio maratón. Teníamos poco tiempo para prepararnos para el Medio Maratón de la CDMX, pero trabajamos en el cierre y logré correrlo. Desde entonces, no hemos parado. He mejorado mis tiempos en 5K, 10K y 21K, y este año pude completar dos medios maratones. Todo esto sin descuidar la fuerza, donde también logramos incrementar pesos en diferentes levantamientos.</p>
+              <p>Del primer medio maratón que corrí en julio de 2024 al último en diciembre del mismo año, logré reducir 33 minutos en mi tiempo para completarlo.</p>
+              <p>Actualmente, mis objetivos son:</p>
+              <ul><li>Mejorar mi fuerza, buscando realizar más repeticiones con los pesos que actualmente manejo en 1-2 repeticiones.</li><li>Preparar un medio maratón buscando un tiempo sub-2.</li><li>Plantearme mi primer maratón completo. No busco un tiempo en esta etapa, solo quiero terminarlo y disfrutar la experiencia.</li></ul>
+              <p>Mi entorno también ha sido clave en este proceso. Mi novia y yo compartimos esta actividad, lo cual nos motiva a seguir progresando juntos. Mi familia ha sido un pilar importante: entreno fuerza con mi papá, quien, a sus 60 años, sigue levantando pesas conmigo y me ayuda como spotter. Además, en algunas carreras van a echarnos porras, lo cual siempre es un gran apoyo.</p>
+              <p>Lo que más me ha gustado de tu método es el seguimiento y la programación estructurada. Los ciclos de 6 semanas, con pruebas y objetivos específicos, me han ayudado a mantener la motivación al ver el progreso constante. Es claro que no siempre se progresa en todo, pero saber que hay avances me mantiene enfocado.</p>
+              <blockquote>“A cualquier persona que esté considerando contratarte, solo les diría que vale totalmente la pena. Si trabajan duro y son dedicados, lograrán sus objetivos poco a poco con una guía excelente como la tuya.”</blockquote>
+              <p>Además, agradezco que compartas contenido tan valioso y gratuito en Más Allá del Fitness. Es difícil encontrar este tipo de información bien estructurada y accesible en las redes.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="testimonio revelar con-fotos" id="miranda-perez">
+        <div class="fotos">
+          <figure class="ancha-f"><img src="assets/testimonios/miranda-perez.jpg" width="900" height="815" alt="Miranda Pérez sonriendo durante el Medio Maratón de Veracruz" loading="lazy"><figcaption>Medio Maratón Veracruz · 2:24:13</figcaption></figure>
+        </div>
+        <div class="texto">
+          <span class="que">Medio maratón · Miranda Pérez</span>
+          <h3>Su medio maratón, sin detenerse</h3>
+          <p>Decidí contratar un entrenador personal porque necesitaba ayuda para saber cómo entrenar de manera correcta y lograr completar una distancia como el medio maratón. Me di cuenta de que no era suficiente correr los fines de semana e ir aumentando distancias; necesitaba trabajar en mi fuerza, y la mejor manera era tener a alguien que me guiara con conocimiento.</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <p>Antes de esto, no tenía experiencia con entrenadores personales. Había tenido entrenadores de volleyball, pero la forma de trabajar era muy diferente. Además, aunque me había inscrito en gimnasios en el pasado, nunca fui constante porque me aburría al no tener un objetivo claro.</p>
+              <p>Fue mi novio quien te encontró, Memo. Empezamos a ver tu trabajo y nos pareció muy bueno. Después de nuestra primera plática, nos gustó mucho cómo planteaste el plan de trabajo y tus conocimientos en temas que nosotros desconocíamos, sobre todo acerca del running.</p>
+              <p>Mi objetivo inicial era claro: completar un medio maratón, y lo logré al 100%. Fue un resultado mucho mejor de lo que esperaba, porque no tuve que detenerme en ningún momento durante la carrera.</p>
+              <p>Ahora mis objetivos han crecido. Quiero mejorar mi tiempo en el medio maratón, repetir la misma carrera el próximo año para comparar mi progreso y, además, prepararme para completar un maratón completo, sin detenerme y teniendo la capacidad de salir caminando de ahí.</p>
+              <p>En cuanto a mi entorno, aunque vivo sola y mi familia no está tan involucrada en mis entrenamientos, me apoyan desde lejos. Cuando visito Veracruz, mi papá nos lleva a carreteras tranquilas y con subidas para entrenar, y después nos consiente con comida rica. Incluso los invité a verme en mi primer medio maratón, que aunque está lejos de casa, parece que sí irán. Además, mi primo, que corre como guía de una persona ciega y es muy rápido, me ha inspirado bastante. Pienso que algún día podría intentar unirme a su grupo, cuando logre ser más rápida.</p>
+              <p>Algo que valoro mucho de Memo es su manera de estructurar los entrenamientos y de guiarnos con tanto conocimiento, incluso si no había tenido entrenadores antes. No he tenido ninguna experiencia negativa en este tiempo, todo ha sido positivo.</p>
+              <blockquote>“A cualquier persona que esté pensando en contratar los servicios de Memo, solo les diría esto: si van en serio con esto, si realmente quieren mejorar y lograr sus objetivos, háganlo sin dudarlo. Vale totalmente la pena.”</blockquote>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="testimonio revelar con-fotos" id="alejandro-gonzalez">
+        <div class="fotos">
+          <figure class="ancha-f"><img src="assets/testimonios/alejandro-gonzalez-antes-despues.jpg" width="900" height="467" alt="Alejandro González antes y después, en el gimnasio" loading="lazy"><figcaption>Antes y después</figcaption></figure>
+        </div>
+        <div class="texto">
+          <span class="que">Fuerza y hábitos · Alejandro González</span>
+          <h3>Constancia sin dejar de disfrutar la vida</h3>
+          <p>Decidí contratar a un coach porque necesitaba una guía específica y personalizada, no solo una rutina genérica. Quería que mi plan de entrenamiento y alimentación se adaptara a mí, a mis ritmos, a mi estilo de vida, no que yo tuviera que forzarme a encajar en un sistema estándar.</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <p>Antes de eso, había tenido experiencias con rutinas genéricas y planes que no consideraban mis tiempos ni mis necesidades reales. Aunque siempre he estado dispuesto a trabajar por mis objetivos, esos métodos me costaban mucho trabajo mantenerlos porque no encajaban en mi vida real.</p>
+              <p>Intenté de todo: múltiples planes de alimentación, cambios drásticos en mi actividad física… pero nada de eso duró ni generó hábitos sostenibles. Cuando escuché a Memo en un podcast con Jero de la Peza, algo me hizo click. Su enfoque me pareció empático, flexible y humano, y sentí que podía conectar con mis circunstancias.</p>
+              <p>Mi objetivo inicial era mejorar mis hábitos y fortalecer mi rutina de ejercicio para hacerme más fuerte. Pero lo que más me limitaba era que los planes anteriores eran muy rígidos o poco sostenibles, y no consideraban que mi agenda no siempre depende de mí. También estaba frustrado porque no tenía tiempo para descansar o seguir una rutina consistente.</p>
+              <p>Con Memo, el proceso ha sido una adaptación constante, que se transforma conmigo. Poco a poco he ido creciendo, y aunque ha habido momentos frustrantes —como cuando el progreso deja de sentirse tan rápido— hoy entiendo que eso es parte natural del proceso, que el cuerpo y la mente se adaptan y que el progreso sigue, aunque no siempre sea lineal.</p>
+              <p>Hoy, mis objetivos son seguir aumentando fuerza y velocidad, y demostrarme a mí mismo que todavía puedo más.</p>
+              <p>Lo que me ayudó a lograr resultados ha sido aprender a descansar y a adaptarme, a aceptar que mi ritmo de vida es acelerado, pero que eso no significa que no pueda ser constante. Ahora mi alimentación y mi entrenamiento son más dinámicos y flexibles, pero también más sólidos.</p>
+              <p>Este proceso me ha enseñado muchísimo. Aprendí que, incluso con asma y alergias desde niño, puedo correr sin ahogarme, correr rápido, tener fuerza, y seguir trabajando intensamente sin dejar de cuidar mi cuerpo. Aprendí que puedo tener una rutina sin dejar de disfrutar la vida: puedo darme gustos, convivir con amigos, tener tropiezos y aun así seguir cumpliendo. El camino no es lineal, y está bien tropezarse —lo importante es no detenerse.</p>
+              <p>Lo que diferencia a Memo no es solo el plan de entrenamiento o el de alimentación. Es su presencia, su empatía y su acompañamiento real. Te va a escribir un día cualquiera para saber cómo vas. Si estás cansado o enfermo, va a ajustar el plan sin regaños, sin juicios. Si estás motivado, te va a empujar a dar más porque él ve tu potencial incluso cuando tú no lo ves. Eso, para quienes llegamos a este proceso sintiéndonos inseguros, vale muchísimo.</p>
+              <p>Además, el plan siempre se ha adaptado a mis días pesados, a mis viajes, a los días con o sin acceso a gimnasio. Ha sido un sistema flexible, no un obstáculo.</p>
+              <blockquote>“Si alguien está pensando en trabajar con Memo, solo puedo decirle: No es solo un coach. Es un compañero de camino, y eso hace toda la diferencia.”</blockquote>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="testimonio revelar con-fotos" id="leopoldo-canales">
+        <div class="fotos">
+          <figure class="ancha-f"><img src="assets/testimonios/leopoldo-canales.jpg" width="720" height="550" alt="Leopoldo Canales frente al Golden Gate en San Francisco" loading="lazy"></figure>
+        </div>
+        <div class="texto">
+          <span class="que">Fuerza y salud · Leopoldo Canales</span>
+          <h3>Más fuerza y mejor glucosa, viajando por trabajo</h3>
+          <p>Antes de empezar con Memo, entrenaba por mi cuenta. Tenía avances, sí, pero con el tiempo me di cuenta de que me estaba estancando. Sabía que con la guía adecuada podía lograr mucho más. Un coach profesional no solo te da estructura, también te motiva y te ayuda a avanzar de forma constante.</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <p>Mi experiencia con gimnasios siempre fue buena, pero no tanto con entrenadores. La mayoría solo te dice qué hacer, pero no se involucra realmente en tu progreso. Probé varios tipos de entrenamiento y planes de alimentación, pero casi siempre terminaba aburriéndome o dejándolos porque no me funcionaban a largo plazo.</p>
+              <p>Lo que me motivó a entrenar contigo fue ver el cambio en mi hermano. Yo siempre lo había impulsado a hacer ejercicio, pero luego lo vi entrenando contigo y su progreso fue impresionante. Eso me inspiró a dar el paso, y la verdad, estoy muy contento de haberlo hecho.</p>
+              <p>Cuando comenzamos el coaching 1-1, mi objetivo era volver a correr, mejorar mi condición física, ganar fuerza y recuperar el gusto por entrenar. Quería algo dinámico que me ayudara no solo físicamente, sino también a nivel mental.</p>
+              <p>Mi mayor limitante era la rutina repetitiva, sentir que hacía lo mismo cada día sin obtener resultados distintos. Con las responsabilidades, el trabajo y el estrés, ya no tenía la misma energía, y eso me frustraba.</p>
+              <p>Pero sí: logré mis objetivos. Hoy corro con constancia, me siento fuerte, y he visto cambios físicos importantes. Además, como persona con diabetes tipo 1, he tenido mejoras notables en mis niveles de glucosa, lo cual ha sido un beneficio enorme.</p>
+              <p>Ahora quiero seguir mejorando mis tiempos en carrera y llegar a levantar 400 lbs en sentadilla y peso muerto. Nunca he sido competitivo con los demás, pero me gusta superarme a mí mismo. Más adelante, no descarto intentar un Hyrox.</p>
+              <p>¿Qué fue clave en el proceso? La constancia, la disciplina y la fuerza mental. A veces creemos que es difícil, pero solo se trata de mantenerte firme. Con el tiempo se vuelve una adicción positiva: ya no quieres fallarte a ti mismo.</p>
+              <p>Hoy me siento más activo, con más energía, más fuerte física y mentalmente, y con mucho más control sobre mi salud.</p>
+              <p>Y algo que valoro mucho es cómo el entrenamiento se adapta a mi estilo de vida. Trabajo muchas horas sentado y viajo constantemente, pero Memo ajusta todo: desde las rutinas en casa hasta entrenamientos en hoteles o sin equipo. Todo ha sido personalizado al 100%.</p>
+              <blockquote>“A quien esté pensando en contratar a Memo, solo puedo decirle: No lo pienses más. Deja de perder el tiempo. Entrenar con Memo puede ser una de las mejores decisiones que tomes en tu vida.”</blockquote>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="testimonio revelar con-fotos" id="diana-diaz">
+        <div class="fotos">
+          <figure class="ancha-f"><img src="assets/testimonios/diana-diaz-antes-despues.jpg" width="900" height="730" alt="Diana Díaz antes y después del coaching" loading="lazy"><figcaption>Antes y después</figcaption></figure>
+        </div>
+        <div class="texto">
+          <span class="que">Composición · Diana Díaz</span>
+          <h3>Perdió el miedo a la fuerza</h3>
+          <p>Decidí contratar un entrenador personal porque buscaba atención personalizada, alguien que realmente conociera mis objetivos y hábitos para diseñar un plan hecho a mi medida. También quería aprender más sobre lo que estaba haciendo, cómo corregirlo, y sentirme con la confianza de hacer todas las preguntas necesarias.</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <p>Antes de ser mamá, entrenaba en gimnasios, pero mi experiencia no fue del todo positiva. Aunque no había restricciones en el uso de los aparatos y podía entrenar sin esperar, los entrenadores no mostraban interés genuino. Me ofrecían inyecciones o suplementos que no se alineaban con mi estilo de vida y, en lugar de armar planes serios, parecían más interesados en platicar que en ayudarme a alcanzar mis objetivos. La mayoría de lo que aprendí fue gracias a compañeros del gimnasio y a la información en internet.</p>
+              <p>Decidí entrenar contigo porque te conozco desde siempre y sé que realmente amas el deporte. Me da mucha confianza tu enfoque: natural, saludable, con disciplina y constancia. También sé que te has preparado y certificado para tener el conocimiento necesario y brindar un entrenamiento seguro y efectivo.</p>
+              <p>Mis objetivos al empezar eran claros: definición corporal y aumento de masa muscular. Ahora, quiero seguir definiendo hasta lograr un six-pack y mantenerme así por un periodo largo.</p>
+              <p>Mi familia me ha apoyado dándome el espacio para entrenar y seguir mi dieta. Mis amigos, por otro lado, me motivan con sus comentarios sobre mi disciplina, pasión por el ejercicio y mi progreso físico. A veces, incluso me buscan como consejera deportiva, lo cual me inspira a seguir esforzándome.</p>
+              <p>Mi experiencia ha sido muy positiva. Perdí el miedo y los mitos alrededor de los ejercicios de fuerza, ¡ahora los amo más de lo que imaginé! Además, los resultados fueron visibles desde la primera semana de entrenamiento, y cada semana que pasa noto cambios positivos en mi cuerpo.</p>
+              <blockquote>“Si alguien está pensando en contratar tus servicios, les diría que no duden en hacerlo. Lograrán sus objetivos de la mejor manera y en las mejores manos.”</blockquote>
+            </div>
+          </details>
+        </div>
+      </article>
+    </div>
+    <div class="testimonios testimonios-texto">
+      <article class="testimonio revelar solo-texto" id="mauricio-muleiro">
+        <div class="texto">
+          <p class="destacado">“Contigo puedo ser honesto si no cumplo con un entrenamiento o con mis macros.”</p>
+          <span class="que">Fuerza y cardio · Mauricio Muleiro</span>
+          <h3>Fuerza y cardio sin dejar de estudiar ni trabajar</h3>
+          <p>Decidí contratar a un entrenador personal porque, si quieres avanzar de forma más rápida y completa hacia tus objetivos, necesitas a alguien con experiencia y un punto de vista objetivo. Un entrenador está más capacitado para sacar todo tu potencial y ayudarte a rendir al máximo en el momento adecuado.</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <p>Mi experiencia anterior en gimnasios no fue la mejor. Intenté entrenar a los 16 años, pero me desanimé rápidamente: era la típica rutina de arroz, pollo, dos horas de pesas y una de cardio. Después de la pandemia, probé con un entrenador en línea, y aunque logré cumplir mis objetivos, el trato era algo distante y rígido en ciertos temas. Decidí seguir por mi cuenta por un tiempo, pero sentía que faltaba algo más.</p>
+              <p>Elegí entrenar contigo porque tu contenido en redes sociales me llamó mucho la atención. Sabía que me iba a sacar de mi zona de confort. Aunque no me gusta correr, creo que hacer cosas que no te gustan fortalece la mente, te enseña resiliencia y disciplina. Además, el hecho de que combines fuerza y cardio es algo admirable. Lograr levantar 1080 libras y después correr un maratón en 24 horas no es algo que cualquiera pueda hacer. Quería alguien con tu experiencia que me ayudara a alcanzar mis objetivos.</p>
+              <p>Al empezar, mi meta principal era tener un estilo de vida saludable que se ajustara a mis tiempos de estudio y trabajo. También quería mejorar mi capacidad aeróbica, ya que después de dos años en el gimnasio, correr por media hora era todo un reto.</p>
+              <p>Hoy puedo decir que he cumplido mis objetivos. Aunque no he competido en un medio maratón o maratón, sé que estoy preparado para completarlos con un tiempo decente y, lo más importante, sin sufrir. También he logrado metas de fuerza, como levantar 100 kg en press de banca y casi 150 kg en peso muerto, duplicando mi peso corporal.</p>
+              <p>Ahora, mi meta es seguir mejorando tanto en fuerza como en cardio, manteniendo un estilo de vida saludable a largo plazo. Aún no tengo un evento específico en mente, pero sé que con tu ayuda definiremos un objetivo claro para el próximo año, probablemente un medio maratón, un maratón o algún reto de levantamiento.</p>
+              <p>Mi familia ha sido un gran apoyo. Entienden que no estoy “a dieta”, pero que tengo ciertas restricciones. No me juzgan por levantarme a correr a las 6 a.m. un domingo y me apoyan incluso regalándome ropa deportiva. Mi novia también es un pilar fundamental en mi progreso; siempre está a mi lado, incluso en mis locuras, como subir el Pico de Orizaba o correr un maratón.</p>
+              <p>Lo que más destaco de entrenar contigo es el trato cercano y personalizado. Por ejemplo, cuando tuve una lumbalgia, estuviste pendiente de mi progreso y adaptaste mi rutina para proteger mi espalda. También entiendo que hay días en los que la vida se interpone, y sé que contigo puedo ser honesto si no cumplo con un entrenamiento o con mis macros. Esa flexibilidad hace toda la diferencia.</p>
+              <blockquote>“Si alguien está considerando contratar tus servicios, les diría que es una gran inversión. Memo te brindará todas las herramientas necesarias para alcanzar tu máximo potencial. Recomiendo que exploren su Instagram o podcast para darse cuenta del enfoque que tiene y cómo puede ayudarte a cumplir tus metas.”</blockquote>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="testimonio revelar solo-texto" id="jimena-tamez">
+        <div class="texto">
+          <p class="destacado">“Cuando te propones algo y le dedicas tiempo y esfuerzo, logras cosas increíbles.”</p>
+          <span class="que">Hyrox · Jimena Tamez</span>
+          <h3>Nunca había corrido</h3>
+          <p>Quería prepararme para mi primer Hyrox y, aunque llevo años haciendo ejercicio de forma constante, nunca había tenido un entrenamiento en forma y personalizado. Sabía que quería estar bien preparada para disfrutar la experiencia al máximo.</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <p>Anteriormente, siempre había entrenado sola o en clases generales, así que no había vivido la experiencia de un entrenamiento 1:1. Puedo decir que sí hace toda la diferencia. Decidí entrenar contigo principalmente por recomendación. Jorge te conocía y confiaba en que me ayudarías a alcanzar mis objetivos, y hoy puedo decir que no se equivocó.</p>
+              <p>Mi mayor reto al comenzar fue correr. Era algo que no hacía, realmente no me gustaba, pero sabía que era una parte clave del Hyrox. Quería preparar mi cuerpo para completar la competencia de la mejor manera posible.</p>
+              <p>Y lo logré. El cuerpo es sorprendente; cuando te propones algo y le dedicas tiempo y esfuerzo, logras cosas increíbles. Ahora mi objetivo es hacer otro Hyrox. Primero me gustaría repetirlo en pareja porque me encantó la experiencia completa, pero mi mayor reto a futuro sería hacerlo sola.</p>
+              <p>A lo largo del proceso, siempre conté con el apoyo de mi familia y mi pareja. Desde las porras hasta acompañarme a enfrentar este gran reto, ese apoyo ha sido lo más importante para mantenerme motivada.</p>
+              <p>En cuanto a retos, lo único “negativo” fue al empezar a correr. Tuve algunas molestias en la rodilla, pero afortunadamente con fisioterapia pude continuar entrenando sin problemas.</p>
+              <p>Lo que más disfruté de entrenar contigo fue el proceso completo. Desde el inicio, cuando hicimos todas las pruebas para evaluar mi nivel, hasta los avances semanales que notaba en mi fuerza y resistencia. El seguimiento y la cercanía que tuviste conmigo hicieron la diferencia: siempre estuviste pendiente de mis dudas, ajustes en el entrenamiento, o si me enfermaba o lastimaba. Esa atención y acompañamiento me motivaron muchísimo y me ayudaron a disfrutar cada paso.</p>
+              <blockquote>“A cualquiera que esté pensando en contratarte, solo les diría: ¡Háganlo! Vale totalmente la pena.”</blockquote>
+              <p>De tus servicios, lo que más me gustó fue la personalización e individualización de los entrenamientos y la cercanía que mantienes en todo el proceso. No cambiaría absolutamente nada. ¡10 de 10, excelente servicio!</p>
+              <p>¡Gracias, coach, por hacer de esta experiencia algo increíble!</p>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="testimonio revelar solo-texto" id="jimena-perez">
+        <div class="texto">
+          <p class="destacado">“Me hizo sentir muy feliz y orgullosa de mí misma.”</p>
+          <span class="que">Medio maratón · Jimena Pérez</span>
+          <h3>Su primer medio maratón</h3>
+          <p>Decidí contratar un entrenador personal porque quería un entrenamiento más personalizado que realmente me ayudara a cumplir mis objetivos y metas.</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <p>Anteriormente, mi experiencia en gimnasios y con entrenadores no fue del todo satisfactoria, ya que no me daban un seguimiento adecuado ni un plan ajustado a lo que yo realmente buscaba. Por eso, cuando me recomendaron trabajar contigo, comencé a explorar tu contenido y me encantó cómo haces todo de una manera tan personalizada.</p>
+              <p>Mi objetivo principal era correr un medio maratón, mejorando mi técnica y velocidad. No solo logré ese objetivo, sino que fue una experiencia que me hizo sentir muy feliz y orgullosa de mí misma. Ahora quiero regresar a correr y trabajar para mejorar mi tiempo y técnica del primer medio maratón que hice.</p>
+              <p>En este proceso, mi familia y amigos me apoyaron muchísimo. Me animaban constantemente y me ayudaron a creer en mí misma, recordándome que era capaz de lograr lo que me estaba proponiendo.</p>
+              <p>Una de las cosas que más valoro de trabajar contigo es cómo siempre buscas conocernos más allá del rol de entrenador. Creas un plan súper personalizado, estás atento a cualquier duda, y si algo no funciona o no nos sentimos cómodos, siempre lo ajustas. Además, ¡eres súper buena onda!</p>
+              <blockquote>“A cualquiera que esté pensando en contratarte, solo puedo decirles que ni lo piensen más. Vas a ayudarles MUCHÍSIMO a lograr sus objetivos, como lo hiciste conmigo. Confié en ti y quedé muy satisfecha con todo.”</blockquote>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="testimonio revelar solo-texto" id="sandra-reyes">
+        <div class="texto">
+          <p class="destacado">“Tener a alguien que te ayude a volver cuando te has perdido… no tiene precio.”</p>
+          <span class="que">Carrera · Sandra Reyes</span>
+          <h3>Volver a correr sin lesionarse</h3>
+          <p>Decidí contratar un coach porque quería retomar el correr y hacer pesas, pero esta vez hacerlo bien, con guía profesional. Sabía que necesitaba a alguien con experiencia, especialmente porque ya había pasado por intentos fallidos.</p>
+          <details class="completo"><summary><span class="abrir">Lee su testimonio completo</span><span class="cerrar">Mostrar menos</span></summary>
+            <div class="resto">
+              <p>Mi experiencia en gimnasios fue buena, aunque nunca había tenido un entrenador como tal. Con otros coaches, la experiencia no fue tan positiva: o sabían de pesas o sabían de correr, pero nunca de ambos.</p>
+              <p>Intenté hacerlo por mi cuenta, siguiendo videos de internet y rutinas de personas que admiraba, pero no me funcionó. Tenía lesiones previas que requerían atención, y sin una estructura adecuada era fácil lastimarme.</p>
+              <p>Lo que me atrajo de Memo fue su enfoque híbrido, algo que había visto solo en entrenadores de España o Estados Unidos, pero que no había encontrado en México.</p>
+              <p>Cuando empezamos a trabajar juntos, mi objetivo era retomar el running de forma consciente, sin lesionarme y aprendiendo a cuidar mi cuerpo. Pero también estaba atravesando una etapa emocional difícil, y eso afectaba mis hábitos: no descansaba lo suficiente, no me comprometía del todo, aunque lo deseara profundamente.</p>
+              <p>Con el tiempo y con acompañamiento, sí he logrado avanzar. Ha habido momentos en los que recaí o dejé de entrenar, pero Memo siempre ha estado ahí para ayudarme a retomar el camino. Eso ha sido clave.</p>
+              <p>Hoy, mis objetivos han evolucionado: quiero seguir corriendo, pero también empezar con la bicicleta, e incluso considerar el nado.</p>
+              <p>Lo que ha marcado la diferencia en este proceso son los hábitos, y el sentir que esto es un trabajo en equipo. Saber que tengo a alguien que me estructura, me guía y también me ayuda a volver cuando me pierdo, ha sido fundamental.</p>
+              <p>Contigo no he tenido experiencias negativas. Sí hubo situaciones personales que me frenaron en su momento, pero gracias a tu acompañamiento pude retomar con calma y consistencia.</p>
+              <p>También valoro mucho lo flexible que ha sido el plan con mi agenda. El hecho de poder adaptar los entrenamientos según dónde voy a estar y el equipo que tengo disponible me ha permitido mantener mis hábitos sin sentirme fuera de ritmo.</p>
+              <blockquote>“A quien esté pensando en trabajar contigo, le diría esto: A veces necesitamos a alguien que sepa estructurar lo que queremos lograr. Trabajar en equipo cambia todo. Y tener a alguien que te ayude a volver cuando te has perdido… no tiene precio.”</blockquote>
+            </div>
+          </details>
+        </div>
+      </article>
+    </div>
+      <!-- TESTIMONIOS:FIN -->
+    </div>
+  </section>
+
+  <!-- Preguntas -->
+  <section class="claro">
+    <div class="wrap faq">
+      <div>
+        <span class="eyebrow">Preguntas</span>
+        <h2 style="margin-top:14px">Lo que me preguntan antes de empezar</h2>
+      </div>
+      <div>
+        <details>
+          <summary>¿Qué pasa después de que te escribo?</summary>
+          <p>Mi equipo te contesta por Instagram, te hace un par de preguntas sobre tu objetivo y agenda contigo una llamada para ver tu caso.</p>
+        </details>
+        <details>
+          <summary>¿Necesito experiencia?</summary>
+          <p>No. Jimena nunca había corrido y terminó su primer Hyrox. Lo que sí necesitas es constancia para registrar tus entrenamientos y hacer el check-in.</p>
+        </details>
+        <details>
+          <summary>¿En cuánto tiempo voy a ver resultados?</summary>
+          <p>Con una buena estructura se progresa rápido. Si no es en 12 semanas, tal vez son 16. No te voy a prometer un tiempo en un número de semanas.</p>
+        </details>
+        <details>
+          <summary>¿Me sirve si viajo o tengo poco tiempo?</summary>
+          <p>Sí. El plan se ajusta a tu agenda. Polo viaja seguido por trabajo y entrena en hoteles o sin equipo cuando hace falta.</p>
+        </details>
+        <details>
+          <summary>¿Cuánto cuesta?</summary>
+          <p>Lo platicamos en la llamada, cuando sepamos qué necesitas.</p>
+        </details>
+      </div>
     </div>
   </section>
 
   <!-- Cierre -->
-  <section class="sep cierre">
+  <section class="cierre brillo">
     <div class="wrap">
-      <span class="eyebrow">Siguiente paso</span>
-      <h2 style="margin-top:12px">¿Ya viste <span class="acento">el video?</span></h2>
+      <span class="eyebrow etq">Siguiente paso</span>
+      <h2 style="margin-top:14px">¿Ya viste <span class="degradado">el video?</span></h2>
       <p class="lead">Mándame <span class="palabra js-palabra">VIDEO</span> por Instagram y dime qué fue lo que más te hizo sentido. Mi equipo te escribe para agendar la llamada.</p>
-      <a class="btn js-ig" href="https://ig.me/m/memosilva.fit" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-        Escribir por Instagram
-      </a>
+      <div class="botones">
+        <a class="btn js-ig" href="https://ig.me/m/memosilva.fit" target="_blank" rel="noopener">
+          <svg class="ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          Escribir por Instagram
+        </a>
+      </div>
       <p class="nota">Al tocar el botón copiamos el mensaje por ti: solo pégalo en el chat.</p>
     </div>
   </section>
@@ -423,17 +695,41 @@ footer a:hover{color:var(--fg)}
 
 <footer>
   <div class="wrap">
-    <span>Run &amp; Lift · Memo Silva · 2026</span>
-    <nav>
-      <a href="https://www.instagram.com/memosilva.fit/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://app.memosilva.fit" target="_blank" rel="noopener">Entrar a la app</a>
-    </nav>
+    <div>
+      <img src="assets/marca/logo-run-lift-blanco.svg" alt="Run & Lift" width="120" height="28" style="height:20px;width:auto">
+      <p style="margin-top:16px;max-width:340px;color:var(--muted)">Coaching 1-1 en línea para corredores y atletas de Hyrox: carrera, fuerza y nutrición en un solo plan.</p>
+    </div>
+    <div class="cols">
+      <div>
+        <h4>Memo Silva</h4>
+        <ul>
+          <li><a href="https://memosilva.fit/">Sitio</a></li>
+          <li><a href="https://memosilva.fit/podcast/">Podcast</a></li>
+          <li><a href="https://memosilva.fit/blog/">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Redes</h4>
+        <ul>
+          <li><a href="https://www.instagram.com/memosilva.fit/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@gsilvarojas" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://open.spotify.com/show/00pWQM6EIHqTI5yVYDNjdq" target="_blank" rel="noopener">Spotify</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Atletas</h4>
+        <ul>
+          <li><a href="https://app.memosilva.fit" target="_blank" rel="noopener">Entrar a la app</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="base"><span>© 2026 Memo Silva · Run &amp; Lift</span><a href="https://memosilva.fit/privacidad/">Aviso de privacidad</a></div>
   </div>
 </footer>
 
 <div class="fija" id="fija">
   <a class="btn js-ig" href="https://ig.me/m/memosilva.fit" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+    <svg class="ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
     Ya lo vi: escribir por Instagram
   </a>
 </div>
@@ -499,6 +795,18 @@ document.querySelectorAll('.js-ig').forEach(a => {
   });
 });
 
+/* ===== Barra superior: sólida al bajar ===== */
+const barraTop = document.getElementById('top');
+const revisarBarra = () => barraTop.classList.toggle('solida', scrollY > 24);
+addEventListener('scroll', revisarBarra, { passive: true }); revisarBarra();
+
+/* ===== Aparecer al bajar ===== */
+const revelar = document.querySelectorAll('.revelar');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  revelar.forEach(el => io.observe(el));
+} else revelar.forEach(el => el.classList.add('visible'));
+
 /* ===== Video principal ===== */
 (function(){
   const caja = document.getElementById('vsl');
@@ -553,12 +861,12 @@ document.querySelectorAll('.js-ig').forEach(a => {
 })();
 
 /* ===== Tarjetas de historias ===== */
-const carril = document.getElementById('carril');
+const carril = document.getElementById('historias');
 HISTORIAS.forEach((h, i) => {
   const b = document.createElement('button');
   b.className = 'tarjeta'; b.type = 'button';
   b.setAttribute('aria-label', 'Ver la historia de ' + h.nombre);
-  b.innerHTML = '<img src="assets/historias/' + h.id + '/01.jpg" alt="" loading="lazy">' +
+  b.innerHTML = '<img src="assets/historias/' + h.id + '/01.jpg" alt="" loading="lazy" width="720" height="900">' +
     '<div class="pie"><div class="dato">' + h.dato + '</div><div class="extra">' + h.extra + '</div>' +
     '<div class="quien"><span>' + h.nombre + '</span><i aria-hidden="true">▶</i></div></div><span class="anillo"></span>';
   b.addEventListener('click', () => abrir(i));
@@ -581,7 +889,7 @@ ENTREVISTAS.forEach(e => {
   const b = document.createElement('button');
   b.className = 'tarjeta video'; b.type = 'button';
   b.setAttribute('aria-label', 'Ver la entrevista de ' + e.nombre);
-  b.innerHTML = '<img src="assets/entrevistas/' + e.id + '.jpg" alt="" loading="lazy">' +
+  b.innerHTML = '<img src="assets/entrevistas/' + e.id + '.jpg" alt="" loading="lazy" width="720" height="1280">' +
     '<span class="etiqueta">' + e.etiqueta + '</span>' +
     '<div class="pie"><div class="cita">' + e.cita + '</div>' +
     '<div class="quien"><span>' + e.nombre + '</span><i aria-hidden="true">▶</i></div></div><span class="anillo"></span>';
@@ -599,6 +907,36 @@ function cerrarRep(){ repVideo.pause(); repVideo.removeAttribute('src'); repVide
 document.getElementById('rep-cerrar').addEventListener('click', cerrarRep);
 rep.addEventListener('click', ev => { if (ev.target === rep) cerrarRep(); });
 document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && rep.classList.contains('abierto')) cerrarRep(); });
+
+/* ===== Carriles con flechas y barra de avance ===== */
+document.querySelectorAll('[data-carril]').forEach(ctrl => {
+  const c = document.getElementById(ctrl.dataset.carril); if (!c) return;
+  const b = ctrl.querySelector('.progreso b');
+  const pintar = () => {
+    const max = c.scrollWidth - c.clientWidth;
+    const vista = c.clientWidth / c.scrollWidth;
+    b.style.width = Math.max(12, vista * 100) + '%';
+    b.style.transform = 'translateX(' + (max > 0 ? (c.scrollLeft / max) * (1 / Math.max(vista, .12) - 1) * 100 : 0) + '%)';
+  };
+  ctrl.querySelectorAll('button[data-dir]').forEach(btn => btn.addEventListener('click', () => {
+    const paso = (c.firstElementChild ? c.firstElementChild.getBoundingClientRect().width + 14 : 300) * (innerWidth > 760 ? 2 : 1);
+    c.scrollBy({ left: paso * +btn.dataset.dir, behavior: 'smooth' });
+  }));
+  c.addEventListener('scroll', pintar, { passive: true }); addEventListener('resize', pintar); pintar();
+});
+
+/* ===== Testimonios: abrir el de la liga y avisar a Meta cuál leen ===== */
+function abrirTestimonio(){
+  const id = decodeURIComponent(location.hash.slice(1));
+  const el = id && document.getElementById(id);
+  const d = el && el.querySelector('details.completo');
+  if (d) { d.open = true; el.classList.add('visible'); }
+}
+abrirTestimonio();
+addEventListener('hashchange', abrirTestimonio);
+document.querySelectorAll('.testimonio details.completo').forEach(d => d.addEventListener('toggle', () => {
+  if (d.open && !d.dataset.avisado) { d.dataset.avisado = 1; const art = d.closest('.testimonio'); rastrear('ViewContent', { content_name: 'Testimonio ' + (art ? art.id : '') }); }
+}));
 
 /* ===== Visor tipo historias ===== */
 const visor = document.getElementById('visor'), medio = document.getElementById('medio'), barras = document.getElementById('barras');
